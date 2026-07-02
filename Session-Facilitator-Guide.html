@@ -1,0 +1,285 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Session Facilitator Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --fg:#1a1a1a; --muted:#666; --accent:#2563eb; --border:#e2e2e2; --bg:#fff; --code:#f4f4f5; }
+body { font-family:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.6; color:var(--fg); background:var(--bg); max-width:860px; margin:0 auto; padding:48px 24px; }
+h1 { font-size:2rem; border-bottom:2px solid var(--border); padding-bottom:.3em; }
+h2 { font-size:1.5rem; margin-top:2em; border-bottom:1px solid var(--border); padding-bottom:.2em; }
+h3 { font-size:1.2rem; margin-top:1.6em; }
+h4 { font-size:1.05rem; color:var(--muted); }
+a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+code { background:var(--code); padding:.15em .4em; border-radius:4px; font-size:.9em; }
+blockquote { border-left:4px solid var(--accent); margin:1em 0; padding:.5em 1em; background:#f8fafc;
+  color:#334155; border-radius:0 6px 6px 0; }
+table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.95em; }
+th,td { border:1px solid var(--border); padding:8px 12px; text-align:left; vertical-align:top; }
+th { background:#f8fafc; }
+hr { border:none; border-top:1px solid var(--border); margin:2em 0; }
+ul.task { list-style:none; padding-left:1.2em; }
+ul.task li input { margin-right:.5em; }
+details { margin:.6em 0; border:1px solid var(--border); border-radius:6px; padding:.4em .8em; }
+summary { cursor:pointer; font-weight:600; }
+li { margin:.2em 0; }
+</style>
+</head><body><h1 id="strategic-project-starts-knowledge-sharing-session-facilitator-guide">Strategic Project Starts — Knowledge-Sharing Session Facilitator Guide</h1>
+<blockquote><p>A runbook for leading a live team session that teaches designers how to start projects</p>
+<p>strategically: getting real requirements, defining scope, and articulating a clear design problem.</p>
+<p>Companion files:</p>
+<ul>
+<li><strong>Team-Handbook.md</strong> — the leave-behind reference for the team</li>
+<li><strong>Project-Start-Template.md</strong> — the fillable doc designers complete per project</li>
+</ul></blockquote>
+<hr>
+<h2 id="table-of-contents">Table of contents</h2>
+<ol>
+<li><a href="#session-overview">Session overview</a></li>
+<li><a href="#learning-objectives">Learning objectives</a></li>
+<li><a href="#suggested-agenda--timing">Suggested agenda &amp; timing</a></li>
+<li><a href="#slide-by-slide-outline">Slide-by-slide outline</a></li>
+<li><a href="#block-1--getting-the-requirements-you-actually-need">Block 1 — Getting requirements</a></li>
+<li><a href="#block-2--know-exactly-what-youre-designing">Block 2 — Defining scope</a></li>
+<li><a href="#block-3--articulate-a-clear-design-problem">Block 3 — Articulating the problem</a></li>
+<li><a href="#live-demo-moments">Live demo moments (DON'T SAY / DO SAY)</a></li>
+<li><a href="#role-play-exercises">Role-play exercises</a></li>
+<li><a href="#discussion-prompts">Discussion prompts</a></li>
+<li><a href="#wrap-up--adoption">Wrap-up &amp; adoption</a></li>
+<li><a href="#facilitator-prep-checklist">Facilitator prep checklist</a></li>
+</ol>
+<hr>
+<h2 id="session-overview">Session overview</h2>
+<p><strong>Audience:</strong> UX design team</p>
+<p><strong>Duration:</strong> 60–90 minutes (90 recommended if you run all role-plays)</p>
+<p><strong>Format:</strong> Live presentation + discussion + short role-plays</p>
+<p><strong>Outcome:</strong> The team understands the three-part strategic start process and commits to using the</p>
+<p>Project-Start-Template on their next project.</p>
+<p><strong>The core message:</strong> A strong project start prevents rework. Before designing, a designer should be</p>
+<p>able to answer <em>"What part of the experience are we changing, and why?"</em> without guessing.</p>
+<hr>
+<h2 id="learning-objectives">Learning objectives</h2>
+<p>By the end of the session, participants can:</p>
+<ol>
+<li>Explain why gathering real requirements up front prevents downstream rework.</li>
+<li>Use conversation scripts to handle common PM/stakeholder situations without conflict.</li>
+<li>Decide whether they have enough scope to start, and run the 7-Step Scope Funnel when they don't.</li>
+<li>Set and confirm scope boundaries with stakeholders in writing.</li>
+<li>Choose and write an appropriate design brief format for their project.</li>
+<li>Extract a user problem when they're handed a solution.</li>
+<li>Complete the Project-Start-Template for a real project.</li>
+</ol>
+<hr>
+<h2 id="suggested-agenda-timing">Suggested agenda &amp; timing</h2>
+<table><thead><tr>
+<th>Time</th>
+<th>Segment</th>
+<th>Notes</th>
+</tr></thead><tbody>
+<tr><td>0:00–0:05</td><td>Welcome &amp; why this matters</td><td>Set the "prevent rework" frame</td></tr>
+<tr><td>0:05–0:25</td><td>Block 1 — Getting requirements</td><td>Concepts + 1 live demo + short discussion</td></tr>
+<tr><td>0:25–0:45</td><td>Block 2 — Defining scope</td><td>7-Step Funnel + readiness check + 1 role-play</td></tr>
+<tr><td>0:45–1:10</td><td>Block 3 — Articulating the problem</td><td>Brief formats + problem extraction + role-play</td></tr>
+<tr><td>1:10–1:25</td><td>The template &amp; how we'll use it</td><td>Walk through Project-Start-Template</td></tr>
+<tr><td>1:25–1:30</td><td>Commitments &amp; close</td><td>Each person picks a project to try it on</td></tr>
+</tbody></table>
+<p>For a 60-minute version: cut to one role-play total and shorten each block by ~5 minutes.</p>
+<hr>
+<h2 id="slide-by-slide-outline">Slide-by-slide outline</h2>
+<ol>
+<li><strong>Title</strong> — Strategic Project Starts</li>
+<li><strong>Why we're here</strong> — the cost of a weak start (rework, wrong problem, misalignment)</li>
+<li><strong>The 3 parts</strong> — Requirements → Scope → Problem</li>
+<li><strong>Block 1 intro</strong> — Get the requirements you actually need</li>
+<li><strong>The one-pager &amp; requirements session</strong> — how to run it</li>
+<li><strong>Conversation scripts</strong> — the DON'T SAY / DO SAY pattern</li>
+<li><strong>"Am I really ready?" diagnostic</strong> — 3 questions</li>
+<li><strong>Block 2 intro</strong> — Know exactly what you're designing</li>
+<li><strong>"Do I have enough info?" readiness check</strong></li>
+<li><strong>The 7-Step Scope Funnel</strong> — business problem → provisional scope</li>
+<li><strong>Scope examples</strong> — small / medium / large</li>
+<li><strong>Confirming boundaries in writing</strong> — the 8 scripts, why "in writing is key"</li>
+<li><strong>Block 3 intro</strong> — Articulate a clear design problem</li>
+<li><strong>7 brief formats</strong> — when to use each</li>
+<li><strong>Alignment approaches</strong> — session / async / PM 1-on-1</li>
+<li><strong>Problem extraction</strong> — when you're handed a solution</li>
+<li><strong>The template</strong> — Project-Start-Template walkthrough</li>
+<li><strong>Commitments &amp; next steps</strong></li>
+</ol>
+<hr>
+<h2 id="block-1-get-the-requirements-you-actually-need">Block 1 — Get the requirements you actually need</h2>
+<p><strong>Key concepts to teach:</strong></p>
+<ul>
+<li>A designer needs specific information to design well: business context, success metrics, scope,</li>
+</ul>
+<p>users/problems, constraints, stakeholders. The <strong>one-pager clarity canvas</strong> captures this in one place.</p>
+<ul>
+<li>Run a <strong>30–45 minute requirements session</strong> with the PM. Send a <strong>pre-meeting message</strong> first so they</li>
+</ul>
+<p>can gather docs/data — this makes the session efficient.</p>
+<ul>
+<li>Fill the one-pager out <strong>together</strong>, then share for a <strong>48-hour stakeholder review</strong> before it's "official."</li>
+<li>Handling friction is about <strong>framing, not confrontation</strong>: you're asking clarifying questions to do your</li>
+</ul>
+<p>job well, not "pushing back."</p>
+<p><strong>Talking points:</strong></p>
+<ul>
+<li>"You're not pushing back on requirements — you're asking questions so you can deliver great work."</li>
+<li>The three reframes for junior designers: it's collaboration, not criticism; questions, not push-back;</li>
+</ul>
+<p>involve your manager if genuinely uncomfortable.</p>
+<ul>
+<li>Anything unknown becomes a documented <strong>assumption with an owner</strong> — otherwise nobody follows up.</li>
+</ul>
+<p><strong>Live demo:</strong> Pick 2–3 DON'T SAY / DO SAY pairs from <a href="#live-demo-moments">Live demo moments</a>.</p>
+<p><strong>Discussion prompt:</strong> "What's the last project where a weak start caused rework? What was missing?"</p>
+<hr>
+<h2 id="block-2-know-exactly-what-you-re-designing">Block 2 — Know exactly what you're designing</h2>
+<p><strong>Key concepts to teach:</strong></p>
+<ul>
+<li><strong>Readiness first:</strong> Use the <em>"Do I Have Enough Info?"</em> checklist. Simple rule of thumb — if you can</li>
+</ul>
+<p>answer <em>"What part of the experience are we changing, and why?"</em> without guessing, you have enough scope.</p>
+<p>If your answer starts with "I think maybe…" run the funnel.</p>
+<ul>
+<li><strong>The 7-Step Scope Funnel</strong> turns a business problem into a provisional design scope:</li>
+<ol>
+<li>Start with the business problem</li>
+<li>Translate it into use cases</li>
+<li>Map tasks and flows within each use case</li>
+<li>Identify possible pain / friction points (as <em>hypotheses</em>)</li>
+<li>Prioritize areas for project scope</li>
+<li>Map dependencies and edges</li>
+<li>Validate assumptions with stakeholders</li>
+</ol>
+<li><strong>Prioritization → scope.</strong> The scope examples show how identifying the #1 driver of a problem</li>
+</ul>
+<p>(e.g. filtering, recipient selection, photo upload) becomes the in-scope area, and everything else is</p>
+<p>explicitly out of scope.</p>
+<ul>
+<li><strong>Confirm boundaries in writing.</strong> The 8 boundary scripts turn vague instructions into agreed-upon,</li>
+</ul>
+<p>documented boundaries — protecting both designer and stakeholder.</p>
+<p><strong>Talking points:</strong></p>
+<ul>
+<li>Scope can be wrong in three ways: not grounded in evidence, too broad, or too narrow (ignoring</li>
+</ul>
+<p>upstream/downstream steps or dependencies).</p>
+<ul>
+<li>Always state what's <strong>out</strong> of scope, not just what's in.</li>
+</ul>
+<p><strong>Role-play:</strong> Scope pushback (see <a href="#role-play-exercises">Role-play exercises</a>).</p>
+<hr>
+<h2 id="block-3-articulate-a-clear-design-problem">Block 3 — Articulate a clear design problem</h2>
+<p><strong>Key concepts to teach:</strong></p>
+<ul>
+<li>There are <strong>7 brief formats</strong> — pick the one that fits the project:</li>
+<ol>
+<li><strong>Problem statement</strong> — Who / What / Where / When / Why</li>
+<li><strong>User need statement</strong> — "[User] needs [need] in order to [goal]"</li>
+<li><strong>Opportunity statement</strong> — enhance something already working</li>
+<li><strong>User story</strong> — As a / I want to / So that + acceptance criteria</li>
+<li><strong>Principles-led brief</strong> — for broad projects; 4–7 guiding principles</li>
+<li><strong>Usability improvement</strong> — current state, heuristics violated, improved state</li>
+<li><strong>Hypothesis statement</strong> — We believe / For / Will result in / Because</li>
+</ol>
+<li><strong>Align before designing.</strong> Three approaches: quick alignment session, async (Slack/email), and a</li>
+</ul>
+<p><strong>PM 1-on-1 (recommended every project)</strong>. Alignment isn't sign-off — it prevents "this isn't what I meant."</p>
+<ul>
+<li><strong>Problem extraction</strong> — when handed a solution, reverse-engineer the user problem: Playback → Business</li>
+</ul>
+<p>alignment → Identify the user → Understand the chain of reasoning → Evidence check → Pick your path.</p>
+<p><strong>Talking points:</strong></p>
+<ul>
+<li>Don't say "that's a solution, not a problem." Say: "Interesting idea. What user problem does this solve?</li>
+</ul>
+<p>Let me add it to our hypothesis section so we can validate it." Mark it <em>needs validation</em>.</p>
+<ul>
+<li>Use the two decision paths: (A) move forward with the presumed need and explore alternatives, or</li>
+</ul>
+<p>(B) explore other user needs first when assumptions are weak.</p>
+<p><strong>Role-play:</strong> Problem extraction (see <a href="#role-play-exercises">Role-play exercises</a>).</p>
+<hr>
+<h2 id="live-demo-moments">Live demo moments</h2>
+<p>Read these aloud as a "watch how a small wording change lands differently" demo. Full script library is</p>
+<p>in the Team Handbook.</p>
+<p><strong>Vague answers:</strong></p>
+<ul>
+<li>DON'T SAY: "That's too vague."</li>
+<li>DO SAY: "Help me understand what good looks like here. If we're measuring success by [metric], what</li>
+</ul>
+<p>number would make this project a win?"</p>
+<p><strong>"We don't have time for this":</strong></p>
+<ul>
+<li>DON'T SAY: "But we need to do this properly."</li>
+<li>DO SAY: "I completely understand time is tight. To avoid rework later that could delay us even more,</li>
+</ul>
+<p>could we spend just 15 minutes on scope and success metrics? That's the bare minimum I need to start</p>
+<p>confidently. The rest we can fill in async."</p>
+<p><strong>Handed a solution:</strong></p>
+<ul>
+<li>DON'T SAY: "That's a solution, not a problem."</li>
+<li>DO SAY: "Interesting idea. What user problem does this solve? Let me add it to our hypothesis section so</li>
+</ul>
+<p>we can validate it during the design process."</p>
+<p><strong>Unrealistic timeline:</strong></p>
+<ul>
+<li>DON'T SAY: "That's impossible."</li>
+<li>DO SAY: "I want to set realistic expectations. Based on the scope we just defined, I'm concerned about</li>
+</ul>
+<p>delivering all of this by [date]. Could we either reduce scope or extend the timeline? Or am I</p>
+<p>misunderstanding how much needs to be done?"</p>
+<p><strong>Stakeholder adds scope mid-meeting:</strong></p>
+<ul>
+<li>DO SAY: "That's an interesting idea. Let me just check our scope doc real quick… [pull up one-pager].</li>
+</ul>
+<p>Looking at what we defined as in-scope, [X] isn't included in this phase. Let's discuss it with [PM]</p>
+<p>after this meeting — we'd need to look at impact on timeline. For now, let's continue reviewing what's</p>
+<p>currently in scope. Sound good?"</p>
+<hr>
+<h2 id="role-play-exercises">Role-play exercises</h2>
+<p>Pair people up, one plays PM/stakeholder, one plays designer. 5 minutes each, then debrief.</p>
+<p><strong>Exercise A — The requirements call (Block 1)</strong></p>
+<p>Scenario: The PM has vague requirements and says "we don't have time for this." The designer opens the</p>
+<p>call, handles the time objection, and gets 15 minutes on scope and success metrics.</p>
+<p><strong>Exercise B — Scope pushback (Block 2)</strong></p>
+<p>Scenario: Stakeholder says "redesign the whole dashboard." The designer uses Script 1 to confirm what's</p>
+<p>in vs. out of scope and gets agreement on boundaries.</p>
+<p><strong>Exercise C — Problem extraction (Block 3)</strong></p>
+<p>Scenario: PM hands the designer a fully-formed solution ("add a chatbot"). The designer runs Playback →</p>
+<p>Business alignment → Identify the user → Chain of reasoning → Evidence check → Pick a path.</p>
+<p><strong>Debrief questions:</strong> What felt natural? What felt hard? Which script would you keep in your back pocket?</p>
+<hr>
+<h2 id="discussion-prompts">Discussion prompts</h2>
+<ul>
+<li>Where do our projects most often go wrong at the start?</li>
+<li>Which of the three parts (requirements / scope / problem) is our team weakest at?</li>
+<li>What's our team's version of "enough scope to start"?</li>
+<li>How do we currently document assumptions — and who owns following up?</li>
+<li>Which brief format fits the kind of work we do most?</li>
+</ul>
+<hr>
+<h2 id="wrap-up-adoption">Wrap-up &amp; adoption</h2>
+<ol>
+<li>Introduce the <strong>Project-Start-Template</strong> and walk through its sections live.</li>
+<li>Ask each person to pick <strong>one upcoming (or current) project</strong> to try it on.</li>
+<li>Point them to the <strong>Action Plan</strong> in the handbook (a 7-day rollout for one project).</li>
+<li>Set a follow-up: in 2–3 weeks, share what worked and what didn't, and refine the template for the team.</li>
+</ol>
+<p><strong>Closing line for the room:</strong> "The template is a tool — adapt it to our culture and team. The goal is</p>
+<p>that none of us starts designing while guessing about what we're changing or why."</p>
+<hr>
+<h2 id="facilitator-prep-checklist">Facilitator prep checklist</h2>
+<ul class="task">
+<li><input type="checkbox" disabled > Read the Team Handbook end to end</li>
+<li><input type="checkbox" disabled > Have the Project-Start-Template open to screen-share</li>
+<li><input type="checkbox" disabled > Pick your 2–3 live demo script pairs</li>
+<li><input type="checkbox" disabled > Choose which role-plays fit your time budget</li>
+<li><input type="checkbox" disabled > Prepare 1 real internal example of a project that suffered from a weak start</li>
+<li><input type="checkbox" disabled > Have the external assets ready to show (One-pager Clarity Canvas image; Problem Extraction FigJam</li>
+</ul>
+<p>template) — links are in the handbook</p>
+<ul class="task">
+<li><input type="checkbox" disabled > Decide the follow-up date for the "what worked" retro</li>
+</ul></body></html>

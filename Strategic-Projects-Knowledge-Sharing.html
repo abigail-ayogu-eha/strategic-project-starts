@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strategic Project Starts — Knowledge Sharing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#0090FC;
+  --primary-2:#54BF85;
+  --secondary:#E5E507;
+  --tertiary:#003963;
+  --neutral:#2B3136;
+  --error:#BA1B1B;
+  --success:#54BF85;
+  --warning:#C0850C;
+  --white:#FFFFFF;
+  --primary-10:#E6F4FF;
+  --primary-20:#CCE9FE;
+  --neutral-20:#D6D8DA;
+  --neutral-10:#EEF0F1;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--neutral);
+  background:var(--primary-10);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Progress bar */
+#progress{
+  position:fixed;top:0;left:0;height:4px;width:0;
+  background:var(--primary);z-index:100;transition:width .2s ease;
+}
+
+/* Slide counter + hint */
+#counter{
+  position:fixed;bottom:20px;right:24px;z-index:100;
+  font-size:.85rem;font-weight:600;color:var(--neutral);
+  background:var(--white);padding:6px 12px;border-radius:999px;
+  box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+#hint{
+  position:fixed;bottom:20px;left:24px;z-index:100;
+  font-size:.8rem;color:#6b7280;
+}
+
+/* Slides */
+.deck{scroll-snap-type:y mandatory;}
+section.slide{
+  min-height:100vh;
+  scroll-snap-align:start;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:80px 8vw;
+  position:relative;
+  border-bottom:1px solid var(--neutral-20);
+}
+section.slide:nth-child(odd){background:var(--white);}
+section.slide:nth-child(even){background:var(--primary-10);}
+
+.eyebrow{
+  font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--primary);margin-bottom:16px;
+}
+.eyebrow.tertiary{color:var(--tertiary);}
+h1{font-size:3.4rem;font-weight:800;line-height:1.05;color:var(--tertiary);letter-spacing:-.02em;}
+h2{font-size:2.4rem;font-weight:800;line-height:1.1;color:var(--tertiary);letter-spacing:-.01em;margin-bottom:24px;}
+h3{font-size:1.25rem;font-weight:700;color:var(--neutral);margin-bottom:8px;}
+p.lead{font-size:1.35rem;line-height:1.5;max-width:52ch;color:var(--neutral);margin-top:20px;}
+p.body{font-size:1.1rem;line-height:1.6;max-width:60ch;margin-top:12px;}
+.muted{color:#5b626a;}
+
+/* Title slide */
+.title-slide{background:linear-gradient(135deg,var(--tertiary),#0090FC 140%)!important;color:var(--white);}
+.title-slide h1{color:var(--white);}
+.title-slide .eyebrow{color:var(--primary-20);}
+.title-slide p.lead{color:#dbeafe;}
+.title-tag{
+  display:inline-block;margin-top:32px;font-size:.95rem;font-weight:600;
+  background:rgba(255,255,255,.15);color:#fff;padding:8px 16px;border-radius:999px;
+}
+
+/* Process cards */
+.row{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;}
+.card{
+  flex:1;min-width:220px;background:var(--white);border:1px solid var(--neutral-20);
+  border-radius:16px;padding:24px;box-shadow:0 1px 3px rgba(0,0,0,.04);
+}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:36px;height:36px;border-radius:50%;background:var(--primary-10);
+  color:var(--primary);font-weight:800;margin-bottom:14px;
+}
+.card.step-2 .num{background:#e7f7ee;color:var(--primary-2);}
+.card.step-3 .num{background:#eaf0f6;color:var(--tertiary);}
+.card p{font-size:1rem;line-height:1.5;color:#4b5158;margin-top:6px;}
+
+/* Say boxes */
+.say{display:flex;gap:20px;flex-wrap:wrap;margin-top:24px;}
+.say .box{flex:1;min-width:280px;border-radius:14px;padding:22px 24px;}
+.box.dont{background:#fbeaea;border-left:5px solid var(--error);}
+.box.do{background:#e9f7ef;border-left:5px solid var(--success);}
+.box .tag{font-weight:800;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px;display:block;}
+.box.dont .tag{color:var(--error);}
+.box.do .tag{color:#2f8f5b;}
+.box p{font-size:1.05rem;line-height:1.5;}
+.box.do p{font-style:italic;}
+
+/* Checklist */
+ul.checks{list-style:none;margin-top:24px;display:flex;flex-direction:column;gap:14px;}
+ul.checks li{
+  font-size:1.15rem;line-height:1.5;padding-left:40px;position:relative;max-width:62ch;
+}
+ul.checks li::before{
+  content:"";position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:6px;
+  background:var(--primary-10);border:2px solid var(--primary);
+}
+ul.checks li strong{color:var(--tertiary);}
+
+/* Numbered funnel */
+ol.funnel{list-style:none;counter-reset:step;margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;}
+ol.funnel li{counter-increment:step;font-size:1.02rem;line-height:1.4;padding-left:44px;position:relative;}
+ol.funnel li::before{
+  content:counter(step);position:absolute;left:0;top:-2px;
+  width:30px;height:30px;border-radius:50%;background:var(--tertiary);color:#fff;
+  font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center;
+}
+
+/* In/out scope columns */
+.scope{display:flex;gap:20px;flex-wrap:wrap;margin-top:24px;}
+.scope .col{flex:1;min-width:260px;border-radius:14px;padding:22px 24px;background:var(--white);border:1px solid var(--neutral-20);}
+.scope .col.in{border-top:5px solid var(--success);}
+.scope .col.out{border-top:5px solid var(--neutral);}
+.scope .col h3{margin-bottom:12px;}
+.scope .col ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.scope .col li{font-size:1rem;padding-left:22px;position:relative;color:#4b5158;}
+.scope .col.in li::before{content:"✓";position:absolute;left:0;color:var(--success);font-weight:800;}
+.scope .col.out li::before{content:"✕";position:absolute;left:0;color:#9aa0a6;font-weight:800;}
+
+/* Brief formats grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px;}
+.fmt{background:var(--white);border:1px solid var(--neutral-20);border-radius:12px;padding:18px 20px;}
+.fmt .name{font-weight:800;color:var(--primary);font-size:1.05rem;}
+.fmt .when{font-size:.95rem;color:#5b626a;margin-top:6px;line-height:1.45;}
+
+/* Callout */
+.callout{
+  margin-top:28px;background:var(--white);border-radius:14px;padding:22px 26px;
+  font-size:1.2rem;line-height:1.5;max-width:62ch;border:1px solid var(--primary-20);
+  border-left:5px solid var(--primary);box-shadow:0 2px 12px rgba(0,144,252,.08);
+}
+.callout strong{color:var(--tertiary);}
+
+/* Apply / links */
+.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;}
+a.linkcard{
+  flex:1;min-width:260px;text-decoration:none;background:var(--white);
+  border:1px solid var(--neutral-20);border-radius:16px;padding:24px;
+  transition:transform .15s ease,box-shadow .15s ease;display:block;
+}
+a.linkcard:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,144,252,.15);border-color:var(--primary);}
+a.linkcard .lname{font-weight:800;color:var(--tertiary);font-size:1.2rem;}
+a.linkcard .ldesc{color:#4b5158;margin-top:8px;line-height:1.5;font-size:1rem;}
+a.linkcard .go{color:var(--primary);font-weight:700;margin-top:12px;display:inline-block;}
+
+.footnote{margin-top:28px;font-size:.95rem;color:#6b7280;}
+
+@media (max-width:640px){
+  h1{font-size:2.3rem;}h2{font-size:1.8rem;}
+  section.slide{padding:64px 6vw;}
+  ol.funnel{grid-template-columns:1fr;}
+}
+@media print{
+  #progress,#counter,#hint{display:none;}
+  section.slide{min-height:auto;page-break-after:always;border:none;}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div id="counter"><span id="cur">1</span> / <span id="total">15</span></div>
+<div id="hint">Use ↑ ↓ or scroll to navigate</div>
+
+<div class="deck">
+
+<!-- 1. Title -->
+<section class="slide title-slide">
+  <div class="eyebrow">Self-guided summary · Read at your own pace</div>
+  <h1>Strategic<br>Project Starts</h1>
+  <p class="lead">How to begin any project with clarity — get the requirements you actually need, define scope, and articulate a clear design problem.</p>
+  <span class="title-tag">A knowledge-sharing summary for the design team</span>
+</section>
+
+<!-- 2. Why this matters -->
+<section class="slide">
+  <div class="eyebrow">Why this matters</div>
+  <h2>A weak start is expensive</h2>
+  <p class="body">When we start designing before we understand the problem, we get rework, misalignment, and solutions to the wrong problem. Vague language like "improve checkout" hides the fact that everyone pictures something different.</p>
+  <div class="callout">The whole approach comes down to one question:<br><strong>"What part of the experience are we changing, and why?"</strong><br>If you can answer that without guessing — you're ready to design.</div>
+</section>
+
+<!-- 3. The 3-part process -->
+<section class="slide">
+  <div class="eyebrow">The process</div>
+  <h2>Three parts to a strong start</h2>
+  <div class="row">
+    <div class="card step-1">
+      <span class="num">1</span>
+      <h3>Requirements</h3>
+      <p>Get the context you actually need: business goal, success metrics, users, constraints, stakeholders.</p>
+    </div>
+    <div class="card step-2">
+      <span class="num">2</span>
+      <h3>Scope</h3>
+      <p>Know exactly what you're designing — and what you're not. Confirm boundaries in writing.</p>
+    </div>
+    <div class="card step-3">
+      <span class="num">3</span>
+      <h3>Problem</h3>
+      <p>Articulate a clear design problem and align on it before you open the canvas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Course 1 intro -->
+<section class="slide">
+  <div class="eyebrow tertiary">Course 1</div>
+  <h2>Get the requirements you actually need</h2>
+  <p class="lead">You need certain information to design well. The goal is to gather it deliberately — not hope it arrives.</p>
+</section>
+
+<!-- 5. One-pager + session -->
+<section class="slide">
+  <div class="eyebrow">Course 1 · The move</div>
+  <h2>Run a requirements session</h2>
+  <ul class="checks">
+    <li>Capture everything in one place with a <strong>one-pager clarity canvas</strong>: business context, success metrics, scope, users &amp; problems, constraints, stakeholders.</li>
+    <li>Send a <strong>pre-meeting message</strong> so the PM can gather docs, then book a <strong>30–45 min session</strong> and fill the one-pager out <strong>together</strong>.</li>
+    <li>Share it for a <strong>48-hour stakeholder review</strong> before it's "official."</li>
+    <li>Every unknown becomes a documented <strong>assumption with an owner</strong> — otherwise nobody follows up.</li>
+  </ul>
+</section>
+
+<!-- 6. Script pattern -->
+<section class="slide">
+  <div class="eyebrow">Course 1 · Handling friction</div>
+  <h2>It's framing, not confrontation</h2>
+  <p class="body">You're not "pushing back" — you're asking questions so you can deliver great work. Swap the confrontational line for a collaborative one.</p>
+  <div class="say">
+    <div class="box dont">
+      <span class="tag">✕ Don't say</span>
+      <p>"That's too vague."</p>
+    </div>
+    <div class="box do">
+      <span class="tag">✓ Do say</span>
+      <p>"Help me understand what good looks like here. If we're measuring success by [metric], what number would make this project a win?"</p>
+    </div>
+  </div>
+  <p class="footnote">The handbook has 15+ of these ready-to-use scripts — for "we don't have time," "I don't know," being handed a solution, unrealistic timelines, and more.</p>
+</section>
+
+<!-- 7. Am I really ready -->
+<section class="slide">
+  <div class="eyebrow">Course 1 · Gut check</div>
+  <h2>"Am I really ready?"</h2>
+  <ul class="checks">
+    <li>Can I explain this project to a stranger in <strong>2 minutes</strong>?</li>
+    <li>If asked "why are we doing this?", can I answer with a <strong>specific business metric</strong>?</li>
+    <li>Do I know what <strong>"done"</strong> looks like?</li>
+  </ul>
+  <p class="footnote muted">If any answer is "no," you need more clarity before designing.</p>
+</section>
+
+<!-- 8. Course 2 intro -->
+<section class="slide">
+  <div class="eyebrow tertiary">Course 2</div>
+  <h2>Know exactly what you're designing</h2>
+  <p class="lead">Scope turns a fuzzy request into a clear box you can design inside — and defend.</p>
+</section>
+
+<!-- 9. Enough scope -->
+<section class="slide">
+  <div class="eyebrow">Course 2 · Readiness</div>
+  <h2>Do I have enough scope?</h2>
+  <div class="callout"><strong>Rule of thumb:</strong> If you can answer <em>"What part of the experience are we changing, and why?"</em> without guessing → you have enough scope.</div>
+  <p class="body">If you hesitate — "I think maybe…", "It could be…", "Probably somewhere around…" — run the <strong>7-Step Scope Funnel</strong>.</p>
+  <p class="footnote muted">Exceptions: tiny tweaks and brand-new 0-1 discovery work don't need the full funnel.</p>
+</section>
+
+<!-- 10. 7-step funnel -->
+<section class="slide">
+  <div class="eyebrow">Course 2 · Framework</div>
+  <h2>The 7-Step Scope Funnel</h2>
+  <p class="body">Turn a business problem into a focused, provisional design scope.</p>
+  <ol class="funnel">
+    <li>Start with the business problem</li>
+    <li>Translate it into use cases</li>
+    <li>Map tasks &amp; flows in each use case</li>
+    <li>Identify possible friction points (as hypotheses)</li>
+    <li>Prioritize the areas for scope</li>
+    <li>Map dependencies &amp; edges</li>
+    <li>Validate assumptions with stakeholders</li>
+  </ol>
+</section>
+
+<!-- 11. In/out + boundary scripts -->
+<section class="slide">
+  <div class="eyebrow">Course 2 · Boundaries</div>
+  <h2>Say what's in — and what's out</h2>
+  <div class="scope">
+    <div class="col in">
+      <h3>In scope</h3>
+      <ul>
+        <li>The specific flows, steps, and screens you'll design</li>
+        <li>Grounded in the #1 driver of the problem</li>
+        <li>Deliverables you'll produce</li>
+      </ul>
+    </div>
+    <div class="col out">
+      <h3>Out of scope</h3>
+      <ul>
+        <li>Adjacent areas not driving the problem</li>
+        <li>Items parked for later phases</li>
+        <li>Anything that would require separate work</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout">Confirm boundaries <strong>in writing</strong> and wait for confirmation before starting. Having it documented protects both you and your stakeholder.</div>
+</section>
+
+<!-- 12. Course 3 intro -->
+<section class="slide">
+  <div class="eyebrow tertiary">Course 3</div>
+  <h2>Articulate a clear design problem</h2>
+  <p class="lead">A shared, written problem statement is what keeps the team solving the same thing.</p>
+</section>
+
+<!-- 13. Brief formats -->
+<section class="slide">
+  <div class="eyebrow">Course 3 · Toolkit</div>
+  <h2>7 brief formats — pick what fits</h2>
+  <div class="grid">
+    <div class="fmt"><div class="name">Problem statement</div><div class="when">Who / What / Where / When / Why — for most projects.</div></div>
+    <div class="fmt"><div class="name">User need</div><div class="when">"[User] needs [need] in order to [goal]."</div></div>
+    <div class="fmt"><div class="name">Opportunity</div><div class="when">For enhancing something already working.</div></div>
+    <div class="fmt"><div class="name">User story</div><div class="when">As a / I want to / So that + acceptance criteria.</div></div>
+    <div class="fmt"><div class="name">Principles-led</div><div class="when">For broad projects — 4–7 guiding principles.</div></div>
+    <div class="fmt"><div class="name">Usability improvement</div><div class="when">Current state → heuristics violated → improved state.</div></div>
+    <div class="fmt"><div class="name">Hypothesis</div><div class="when">We believe / For / Will result in / Because.</div></div>
+  </div>
+</section>
+
+<!-- 14. Align + extract -->
+<section class="slide">
+  <div class="eyebrow">Course 3 · Before you design</div>
+  <h2>Align, and extract when needed</h2>
+  <ul class="checks">
+    <li><strong>Align first.</strong> A quick <strong>PM 1-on-1 is recommended every project</strong> — alignment isn't sign-off, it prevents "this isn't what I meant."</li>
+    <li><strong>Handed a solution?</strong> Extract the problem: Playback → Business alignment → Identify the user → Chain of reasoning → Evidence check → Pick your path.</li>
+    <li>Don't say "that's a solution, not a problem." Say: <em>"Interesting idea — what user problem does this solve? Let me log it as a hypothesis to validate."</em></li>
+  </ul>
+</section>
+
+<!-- 15. Apply it -->
+<section class="slide">
+  <div class="eyebrow">Put it to work</div>
+  <h2>Apply it on your next project</h2>
+  <p class="body">Try the process on one upcoming (or current) project. The full scripts, checklists, and examples live in the handbook — and the template gives you a doc to fill out per project.</p>
+  <div class="links">
+    <a class="linkcard" href="Team-Handbook.html">
+      <div class="lname">Team Handbook</div>
+      <div class="ldesc">Every template, script, checklist, and worked example across all 3 courses.</div>
+      <span class="go">Open the handbook →</span>
+    </a>
+    <a class="linkcard" href="Project-Start-Template.html">
+      <div class="lname">Project Start Template</div>
+      <div class="ldesc">A fillable doc to complete at the start of each project, with a readiness gate.</div>
+      <span class="go">Open the template →</span>
+    </a>
+  </div>
+  <p class="footnote">Tip: there's a 7-day action plan in the handbook to roll this out on your first project.</p>
+</section>
+
+</div>
+
+<script>
+(function(){
+  var slides = Array.prototype.slice.call(document.querySelectorAll('section.slide'));
+  var progress = document.getElementById('progress');
+  var cur = document.getElementById('cur');
+  document.getElementById('total').textContent = slides.length;
+
+  function update(){
+    var idx = 0, mid = window.innerHeight/2;
+    for(var i=0;i<slides.length;i++){
+      var r = slides[i].getBoundingClientRect();
+      if(r.top <= mid && r.bottom >= mid){ idx = i; break; }
+    }
+    cur.textContent = idx+1;
+    var max = document.body.scrollHeight - window.innerHeight;
+    progress.style.width = (max>0 ? (window.scrollY/max*100) : 0) + '%';
+  }
+
+  function go(dir){
+    var mid = window.innerHeight/2, target = null;
+    for(var i=0;i<slides.length;i++){
+      var r = slides[i].getBoundingClientRect();
+      if(r.top <= mid && r.bottom >= mid){
+        target = slides[Math.min(Math.max(i+dir,0),slides.length-1)];
+        break;
+      }
+    }
+    if(target) target.scrollIntoView({behavior:'smooth'});
+  }
+
+  window.addEventListener('scroll', update, {passive:true});
+  window.addEventListener('resize', update);
+  window.addEventListener('keydown', function(e){
+    if(e.key==='ArrowDown'||e.key==='PageDown'||e.key===' '){ e.preventDefault(); go(1); }
+    else if(e.key==='ArrowUp'||e.key==='PageUp'){ e.preventDefault(); go(-1); }
+    else if(e.key==='Home'){ e.preventDefault(); slides[0].scrollIntoView({behavior:'smooth'}); }
+    else if(e.key==='End'){ e.preventDefault(); slides[slides.length-1].scrollIntoView({behavior:'smooth'}); }
+  });
+  update();
+})();
+</script>
+</body>
+</html>

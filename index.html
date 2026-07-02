@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strategic Project Starts — Design Team Resources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#0090FC;--primary-2:#54BF85;--tertiary:#003963;--neutral:#2B3136;
+  --white:#FFFFFF;--primary-10:#E6F4FF;--primary-20:#CCE9FE;--neutral-20:#D6D8DA;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  font-family:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--neutral);background:var(--primary-10);-webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+.hero{
+  background:linear-gradient(135deg,var(--tertiary),#0090FC 140%);color:#fff;
+  padding:72px 8vw 64px;
+}
+.eyebrow{font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--primary-20);margin-bottom:14px;}
+.hero h1{font-size:3rem;font-weight:800;line-height:1.05;letter-spacing:-.02em;}
+.hero p{font-size:1.25rem;line-height:1.5;max-width:60ch;margin-top:18px;color:#dbeafe;}
+.wrap{max-width:1000px;margin:0 auto;padding:56px 8vw 72px;}
+.section-label{font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--primary);margin-bottom:20px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+a.card{
+  text-decoration:none;background:var(--white);border:1px solid var(--neutral-20);border-radius:16px;
+  padding:28px;display:flex;flex-direction:column;gap:10px;
+  transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease;
+}
+a.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,144,252,.15);border-color:var(--primary);}
+.card .badge{
+  align-self:flex-start;font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  padding:4px 10px;border-radius:999px;background:var(--primary-10);color:var(--primary);
+}
+.card .badge.deck{background:#eaf0f6;color:var(--tertiary);}
+.card .badge.tool{background:#e7f7ee;color:#2f8f5b;}
+.card h2{font-size:1.4rem;font-weight:800;color:var(--tertiary);}
+.card p{font-size:1rem;line-height:1.55;color:#4b5158;}
+.card .go{color:var(--primary);font-weight:700;margin-top:4px;}
+.start-here{border:2px solid var(--primary);}
+.footer{max-width:1000px;margin:0 auto;padding:0 8vw 56px;color:#6b7280;font-size:.95rem;line-height:1.6;}
+@media (max-width:640px){.hero h1{font-size:2.2rem;}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">Design Team Resources</div>
+  <h1>Strategic Project Starts</h1>
+  <p>Everything you need to begin a project with clarity — get the requirements you actually need, define scope, and articulate a clear design problem.</p>
+</header>
+
+<main class="wrap">
+  <div class="section-label">Start here</div>
+  <div class="grid" style="margin-bottom:40px;">
+    <a class="card start-here" href="Strategic-Projects-Knowledge-Sharing.html">
+      <span class="badge deck">Slide deck · ~10 min read</span>
+      <h2>Knowledge-Sharing Summary</h2>
+      <p>A self-guided overview of the whole approach. Read it on your own to get the big picture before diving into the details.</p>
+      <span class="go">Open the deck →</span>
+    </a>
+  </div>
+
+  <div class="section-label">Reference &amp; tools</div>
+  <div class="grid">
+    <a class="card" href="Team-Handbook.html">
+      <span class="badge">Reference</span>
+      <h2>Team Handbook</h2>
+      <p>The complete reference — every template, conversation script, checklist, and worked example across all three courses.</p>
+      <span class="go">Open the handbook →</span>
+    </a>
+    <a class="card" href="Project-Start-Template.html">
+      <span class="badge tool">Fillable template</span>
+      <h2>Project Start Template</h2>
+      <p>A doc to complete at the start of each project: business context, scope, design brief, assumptions, and a readiness gate.</p>
+      <span class="go">Open the template →</span>
+    </a>
+    <a class="card" href="Session-Facilitator-Guide.html">
+      <span class="badge">Facilitator guide</span>
+      <h2>Session Facilitator Guide</h2>
+      <p>For running a live knowledge-sharing session — agenda, talking points, live demos, and role-play exercises.</p>
+      <span class="go">Open the guide →</span>
+    </a>
+  </div>
+</main>
+
+<footer class="footer">
+  Tip: the handbook includes a 7-day action plan to roll this out on your first project.
+</footer>
+</body>
+</html>

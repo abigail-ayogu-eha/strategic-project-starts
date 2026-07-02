@@ -1,0 +1,920 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Team Handbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --fg:#1a1a1a; --muted:#666; --accent:#2563eb; --border:#e2e2e2; --bg:#fff; --code:#f4f4f5; }
+body { font-family:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.6; color:var(--fg); background:var(--bg); max-width:860px; margin:0 auto; padding:48px 24px; }
+h1 { font-size:2rem; border-bottom:2px solid var(--border); padding-bottom:.3em; }
+h2 { font-size:1.5rem; margin-top:2em; border-bottom:1px solid var(--border); padding-bottom:.2em; }
+h3 { font-size:1.2rem; margin-top:1.6em; }
+h4 { font-size:1.05rem; color:var(--muted); }
+a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+code { background:var(--code); padding:.15em .4em; border-radius:4px; font-size:.9em; }
+blockquote { border-left:4px solid var(--accent); margin:1em 0; padding:.5em 1em; background:#f8fafc;
+  color:#334155; border-radius:0 6px 6px 0; }
+table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.95em; }
+th,td { border:1px solid var(--border); padding:8px 12px; text-align:left; vertical-align:top; }
+th { background:#f8fafc; }
+hr { border:none; border-top:1px solid var(--border); margin:2em 0; }
+ul.task { list-style:none; padding-left:1.2em; }
+ul.task li input { margin-right:.5em; }
+details { margin:.6em 0; border:1px solid var(--border); border-radius:6px; padding:.4em .8em; }
+summary { cursor:pointer; font-weight:600; }
+li { margin:.2em 0; }
+</style>
+</head><body><h1 id="strategic-project-starts-team-handbook">Strategic Project Starts — Team Handbook</h1>
+<blockquote><p>✨ <strong>START HERE</strong></p>
+<p>This handbook collects all the tools, templates, checklists and scripts for starting projects</p>
+<p>strategically — everything in one place. It covers the three parts of a strong project start:</p>
+<p>getting the requirements you actually need, defining scope, and articulating a clear design problem.</p>
+<p>Companion files:</p>
+<ul>
+<li><strong>Session-Facilitator-Guide.md</strong> — for running a live knowledge-sharing session</li>
+<li><strong>Project-Start-Template.md</strong> — the fillable doc to complete per project</li>
+</ul></blockquote>
+<hr>
+<h2 id="table-of-contents">Table of contents</h2>
+<ul>
+<li><a href="#course-1--get-the-requirements-you-actually-need">Course 1 — Get the requirements you actually need</a></li>
+<ul>
+<li><a href="#c1-templates">Templates</a></li>
+<li><a href="#c1-conversation-scripts">Conversation scripts</a></li>
+<li><a href="#c1-frameworks">Frameworks</a></li>
+</ul>
+<li><a href="#course-2--know-exactly-what-youre-designing">Course 2 — Know exactly what you're designing</a></li>
+<ul>
+<li><a href="#do-i-have-enough-info-scope-readiness-checklist">Readiness: "Do I have enough info?"</a></li>
+<li><a href="#the-7-step-scope-funnel">The 7-Step Scope Funnel</a></li>
+<li><a href="#scope-examples">Scope examples</a></li>
+<li><a href="#scope-pushback-checklist">Scope pushback checklist</a></li>
+<li><a href="#boundary-confirmation-scripts">Boundary confirmation scripts (1–8)</a></li>
+</ul>
+<li><a href="#course-3--articulate-a-clear-design-problem">Course 3 — Articulate a clear design problem</a></li>
+<ul>
+<li><a href="#design-brief-formats">7 design brief formats</a></li>
+<li><a href="#design-brief-examples">Design brief examples</a></li>
+<li><a href="#alignment-approaches">Alignment approaches</a></li>
+<li><a href="#problem-extraction-when-youre-handed-a-solution">Problem extraction (handed a solution)</a></li>
+</ul>
+</ul>
+<blockquote><p><strong>Note on external assets:</strong> Two resources live outside this handbook — the <strong>One-pager Clarity Canvas</strong></p>
+<p>(image + downloadable template) and the <strong>Problem Extraction Framework FigJam template</strong>. Links are noted</p>
+<p>where they appear. These are external files and are not embedded here.</p></blockquote>
+<hr>
+<span id="course-1--get-the-requirements-you-actually-need"></span>
+<h1 id="course-1-get-the-requirements-you-actually-need">Course 1 — Get the requirements you actually need</h1>
+<p>The goal of Course 1 is to gather the context you need before designing: business context, success</p>
+<p>metrics, scope, users and problems, constraints, and stakeholders. The <strong>one-pager clarity canvas</strong> is the</p>
+<p>single place to capture it all.</p>
+<span id="c1-templates"></span>
+<h2 id="templates">Templates</h2>
+<h3 id="one-pager-clarity-canvas">One-pager clarity canvas</h3>
+<blockquote><p><strong>External asset:</strong> The clarity canvas has a downloadable template and a screenshot that live outside this</p>
+<p>handbook (originally a Google Drive download). Reconstructed fields for this canvas are provided in</p>
+<p><strong>Project-Start-Template.md</strong>, based on the requirements-session agenda and readiness checklists.</p></blockquote>
+<h3 id="pre-meeting-email-slack-message-to-pm">Pre-meeting email &amp; Slack message to PM</h3>
+<p><strong>EMAIL</strong></p>
+<blockquote><p><strong>Subject: Requirements Session Prep — [Project Name]</strong></p>
+<p>Hi [PM Name],</p>
+<p>I'd like to schedule an alignment session for [Project Name] so I can gather all the context I need to</p>
+<p>start designing effectively.</p>
+<p>This usually takes about 30–45 minutes and helps me understand the problem we're solving, who we're</p>
+<p>solving it for, and what success looks like — so I can deliver designs that hit the mark the first time.</p>
+<p><strong>When works for you this week or next?</strong></p>
+<p>Once we schedule it, I'll send over the key areas we'll cover so you can gather any relevant documents or</p>
+<p>data beforehand. This makes our time together much more efficient.</p>
+<p>Looking forward to getting this project started on the right foot.</p>
+<p>Best,</p>
+<p>[Your Name]</p></blockquote>
+<p><strong>SLACK MESSAGE</strong></p>
+<blockquote><p>Hey [PM Name] 👋</p>
+<p>Before I dive into [Project Name], I'd love to grab 30–45 min with you for a quick alignment session.</p>
+<p>Basically just want to make sure I understand the problem we're solving, who it's for, and what success</p>
+<p>looks like — so my designs actually hit the mark instead of needing a ton of revisions later.</p>
+<p>When's good for you this week or next?</p>
+<p>Once we lock in a time, I'll send over the topics we'll cover so you can prep anything relevant. Makes the</p>
+<p>session way more efficient 👍</p></blockquote>
+<h3 id="meeting-agenda-template">Meeting agenda template</h3>
+<p><strong>Requirements Session Meeting Agenda</strong></p>
+<p><strong>Meeting:</strong> [Project Name] Requirements Session</p>
+<p><strong>Duration:</strong> 45 minutes</p>
+<p><strong>Attendees:</strong> [Your name, PM name, + anyone else needed]</p>
+<ol>
+<li><strong>Business Context (10 min)</strong></li>
+<ul>
+<li>What problem are we solving / opportunity we're pursuing?</li>
+<li>How does this support business goals?</li>
+<li>What triggered this project?</li>
+</ul>
+<li><strong>Success Metrics (5 min)</strong></li>
+<ul>
+<li>What metrics define success?</li>
+<li>Target numbers and timeline</li>
+<li>Who tracks post-launch?</li>
+</ul>
+<li><strong>Scope &amp; Timeline (10 min)</strong></li>
+<ul>
+<li>What's in/out of scope?</li>
+<li>Key milestones and deadlines</li>
+<li>Phase boundaries</li>
+</ul>
+<li><strong>Users &amp; Problems (10 min)</strong></li>
+<ul>
+<li>What do we know about users?</li>
+<li>What problems are validated vs assumed?</li>
+<li>What research exists?</li>
+</ul>
+<li><strong>Constraints &amp; Risks (5 min)</strong></li>
+<ul>
+<li>Technical limitations</li>
+<li>Dependencies</li>
+<li>Known risks</li>
+</ul>
+<li><strong>Stakeholders (3 min)</strong></li>
+<ul>
+<li>Who needs to be involved?</li>
+<li>How do they want updates?</li>
+</ul>
+<li><strong>Next Steps (2 min)</strong></li>
+<ul>
+<li>I'll clean this up and share by [date]</li>
+<li>Review deadline: [date]</li>
+<li>Design kickoff: [date]</li>
+</ul>
+</ol>
+<h3 id="stakeholder-review-email">Stakeholder review email</h3>
+<blockquote><p><strong>Subject:</strong> [Project Name] — Requirements Summary &amp; Alignment Check</p>
+<p>Hi team,</p>
+<p>I've put together a requirements summary for [Project Name] based on my conversation with [PM Name]. This</p>
+<p>captures the business context, scope, success metrics, user problems, constraints, and timeline.</p>
+<p><strong>🎯 Action required:</strong> Please review by [date, 48 hours from now]. If anything looks incorrect or if you</p>
+<p>have concerns, please flag them by [date]. After that date, any changes to requirements will go through</p>
+<p>our change protocol to assess impact on timeline and scope.</p>
+<p>[Link to one-pager or attach as PDF]</p>
+<p>Key things to verify:</p>
+<ul>
+<li>Business context and success metrics (Section 1–2)</li>
+<li>What's in/out of scope (Section 3)</li>
+<li>Timeline expectations (Section 4)</li>
+<li>Technical constraints (Section 8)</li>
+</ul>
+<p>Thanks!</p>
+<p>[Your name]</p></blockquote>
+<h3 id="push-back-on-unclear-requirements-email">Push-back on unclear requirements email</h3>
+<blockquote><p><strong>Subject:</strong> [Project Name] — Need Clarity Before Starting</p>
+<p>Hi [PM Name],</p>
+<p>I've reviewed the project brief for [Project Name] and I want to flag a few gaps before I start designing.</p>
+<p>Without these answered, I risk designing something that needs significant rework later:</p>
+<p><strong>Blockers:</strong></p>
+<ol>
+<li>[Specific gap, e.g., "We don't have a clear success metric — how will we know if this worked?"]</li>
+<li>[Specific gap, e.g., "The scope mentions 'improving onboarding' but doesn't specify which steps or user segments"]</li>
+<li>[Specific gap, e.g., "No information on technical constraints — are there any limitations I should design within?"]</li>
+</ol>
+<p>Can we schedule 30 minutes this week to fill these in? I've created a one-pager template we can walk</p>
+<p>through together.</p>
+<p>Until we have clarity on these, I can [alternative productive task, e.g., "review existing research" or</p>
+<p>"audit competitor flows"], but I don't want to start detailed design work.</p>
+<p>Let me know what works for your schedule.</p>
+<p>[Your Name]</p></blockquote>
+<h3 id="stakeholder-wants-to-add-scope-response">Stakeholder wants to add scope — response</h3>
+<p><strong>In the meeting, when someone says "Can we also add [X]?"</strong></p>
+<blockquote><p>"That's an interesting idea. Let me just check our scope doc real quick…"</p>
+<p>[Pull up the one-pager on screen]</p>
+<p>"Looking at what we defined as in-scope, [X] isn't included in this phase. If you feel it should be added,</p>
+<p>let's discuss it with [PM Name] after this meeting — we'd need to look at impact on timeline and what else</p>
+<p>might need to shift. For now, let's continue reviewing what's currently in scope so we can get your</p>
+<p>feedback on that. Sound good?"</p></blockquote>
+<p><strong>Follow-up (async after meeting):</strong></p>
+<blockquote><p>Hey [Stakeholder Name],</p>
+<p>Following up on your suggestion to add [X] to [Project Name]. I've noted it down, but it's currently not</p>
+<p>included in Phase 1 scope.</p>
+<p>A few options:</p>
+<ol>
+<li><strong>Add to Phase 2</strong> — We can include it in the next iteration without impacting current timeline</li>
+<li><strong>Add to Phase 1 and adjust timeline</strong> — Would push delivery from [date] to [estimated new date]</li>
+<li><strong>Add to Phase 1 and reduce scope</strong> — Would need to remove [other feature] to make room</li>
+</ol>
+<p>Let me know which direction you prefer and I'll coordinate with [PM Name].</p></blockquote>
+<span id="c1-conversation-scripts"></span>
+<h2 id="conversation-scripts">Conversation scripts</h2>
+<p>These are for filling out the clarity canvas during the requirements call. The pattern is always the same:</p>
+<p>avoid the confrontational line, use the collaborative one.</p>
+<h3 id="how-to-open-the-requirements-call">How to open the requirements call</h3>
+<blockquote><p>"Thanks for making time for this. I want to make sure I have everything I need to design confidently and</p>
+<p>avoid any rework later. I've put together a one-pager we can fill out together, should take about 30–45</p>
+<p>minutes. I'll share my screen and we'll walk through each section. Sound good?"</p></blockquote>
+<h3 id="when-the-pm-gives-vague-answers">When the PM gives vague answers</h3>
+<ul>
+<li>❌ DON'T SAY: "That's too vague."</li>
+<li>✅ DO SAY: "Help me understand what good looks like here. If we're measuring success by [metric], what</li>
+</ul>
+<p>number would make this project a win?"</p>
+<ul>
+<li>✅ OR: "Can you give me an example of what that would look like for a user?"</li>
+</ul>
+<h3 id="when-the-pm-says-we-don-t-have-time-for-this">When the PM says "we don't have time for this"</h3>
+<ul>
+<li>❌ DON'T SAY: "But we need to do this properly."</li>
+<li>✅ DO SAY: "I completely understand time is tight. To avoid rework later that could delay us even more,</li>
+</ul>
+<p>could we spend just 15 minutes on scope and success metrics? That's the bare minimum I need to start</p>
+<p>confidently. The rest we can fill in async or in smaller chunks."</p>
+<h3 id="when-the-pm-says-i-don-t-know">When the PM says "I don't know"</h3>
+<ul>
+<li>❌ DON'T SAY: "You should know this."</li>
+<li>✅ DO SAY: "No problem — let's mark this as an assumption and we can validate it later. Is there anyone</li>
+</ul>
+<p>else we could speak to to get this answered?"</p>
+<p>Then add it to the one-pager as an open task <strong>with a clear owner</strong> — that's really important, else nobody</p>
+<p>will do it. The PM may have just been briefed and hasn't had time to gather everything you need.</p>
+<h3 id="when-given-a-solution-instead-of-a-problem">When given a solution instead of a problem</h3>
+<ul>
+<li>❌ DON'T SAY: "That's a solution, not a problem."</li>
+<li>✅ DO SAY: "Interesting idea. What user problem does this solve? Let me add it to our hypothesis section so</li>
+</ul>
+<p>we can validate it during the design process."</p>
+<p>Then in the hypothesis column, write: "Hypothesis: [Solution] will solve [assumed user problem]" and mark it</p>
+<p>"needs validation." This makes it clear it's an assumption while showing you're willing to test it.</p>
+<h3 id="when-the-pm-pivots-mid-explanation">When the PM pivots mid-explanation</h3>
+<ul>
+<li>❌ DON'T SAY: "Wait, that's not what you said earlier."</li>
+<li>✅ DO SAY: "Just to make sure I've captured this correctly, let me read back what I've noted… [read it</li>
+</ul>
+<p>back]. Does that sound right or should I change this?"</p>
+<h3 id="when-you-re-genuinely-confused">When you're genuinely confused</h3>
+<ul>
+<li>✅ DO SAY: "I want to make sure I understand this correctly. Can you explain how [thing A] relates to</li>
+</ul>
+<p>[thing B]?"</p>
+<p><strong>Never pretend you understand something you don't.</strong> Clarifying now saves weeks later.</p>
+<h3 id="when-they-give-contradictory-information-from-different-stakeholders">When they give contradictory information from different stakeholders</h3>
+<ul>
+<li>❌ DON'T SAY: "But [stakeholder] told me something different."</li>
+<li>✅ DO SAY: "I want to make sure I have this right. I heard [X] from our conversation today. I also heard</li>
+</ul>
+<p>[Y] from [stakeholder]. Can you help me understand which is correct, or if both are true, how they fit</p>
+<p>together?"</p>
+<h3 id="when-there-are-no-metrics-defined">When there are NO metrics defined</h3>
+<ul>
+<li>✅ DO SAY: "I want to make sure we know if this project worked. What metric would you expect to change if</li>
+</ul>
+<p>we're successful? Even if we're not tracking it perfectly, it helps me understand what 'good' looks like."</p>
+<p>Then help them define it. You can suggest:</p>
+<ul>
+<li>"Would reducing drop-off at [step] be a success?"</li>
+<li>"Would increasing completion rate be a success?"</li>
+<li>"Would reducing support tickets be a success?"</li>
+</ul>
+<p><strong>When they don't include you in measuring results:</strong></p>
+<blockquote><p>"I'd love to be included in reviewing the results so I can learn what worked and what didn't. Could I join</p>
+<p>the monthly review meetings? Or could you share the data with me once it's available?"</p></blockquote>
+<h3 id="when-scope-and-timeline-don-t-match">When scope and timeline don't match</h3>
+<ul>
+<li>❌ DON'T SAY: "That's impossible."</li>
+<li>✅ DO SAY: "Looking at the scope and timeline together, I want to flag that designing [X] by [date] feels</li>
+</ul>
+<p>tight. Would we consider reducing scope or adjusting the timeline, or am I misunderstanding what we're</p>
+<p>delivering?"</p>
+<h3 id="when-the-timeline-is-unrealistic">When the timeline is unrealistic</h3>
+<ul>
+<li>❌ DON'T SAY: "That's impossible."</li>
+<li>✅ DO SAY: "I want to make sure I set realistic expectations. Based on the scope we just defined, I'm</li>
+</ul>
+<p>concerned about delivering all of this by [date]. Could we either reduce scope or extend the timeline? Or</p>
+<p>am I misunderstanding how much needs to be done?"</p>
+<h3 id="when-there-s-no-research-or-data">When there's no research or data</h3>
+<ul>
+<li>✅ DO SAY: "Okay, so we're designing based on assumptions right now. Let's list those assumptions clearly</li>
+</ul>
+<p>so we know what we need to validate later. What do we think users are struggling with?"</p>
+<h3 id="when-told-to-execute-a-solution-without-exploring-alternatives">When told to execute a solution without exploring alternatives</h3>
+<ul>
+<li>❌ DON'T SAY: "But that might not be the best solution."</li>
+<li>✅ DO SAY: "I'm happy to explore that direction. Just to cover our bases, can we also explore 1–2</li>
+</ul>
+<p>alternative approaches? That way if [solution] has any unexpected constraints, we have backup options.</p>
+<p>It's a design best practice to explore multiple directions before committing."</p>
+<h3 id="when-the-pm-doesn-t-see-any-risks">When the PM doesn't see any risks</h3>
+<ul>
+<li>✅ DO SAY: "Let me list a few potential risks I can think of, and you can tell me if they're actual</li>
+</ul>
+<p>concerns or not:</p>
+<ul>
+<li>What if engineering says this is more complex than expected?</li>
+<li>What if users don't respond to this design the way we expect?</li>
+<li>What if [dependency] is delayed?</li>
+</ul>
+<p>Do any of these concern you, or am I overthinking it?"</p>
+<h3 id="when-everything-is-an-assumption-and-nothing-is-validated">When everything is an assumption and nothing is validated</h3>
+<p><strong>Option 1 — Flag the risk openly:</strong></p>
+<blockquote><p>"I want to highlight that we're designing based on assumptions rather than validated problems. This</p>
+<p>increases risk of building something users don't need. I recommend [quick validation method] before we</p>
+<p>build."</p></blockquote>
+<p><strong>Option 2 — Propose scrappy validation:</strong></p>
+<ul>
+<li>5 user interviews (1 week)</li>
+<li>Competitive analysis (2 days)</li>
+<li>Data analysis of existing behavior (3 days)</li>
+<li>Concept testing with prototype (1 week)</li>
+</ul>
+<p><strong>Option 3 — If they say "no time to validate," document the risk:</strong></p>
+<blockquote><p>"Understood. I'll proceed with the design based on current assumptions, with the understanding that we may</p>
+<p>need significant iteration post-launch once we have real user data."</p></blockquote>
+<h3 id="when-engineering-isn-t-sure-yet">When engineering isn't sure yet</h3>
+<ul>
+<li>✅ DO SAY: "Okay, no problem. Can we plan a follow-up conversation once I have a design direction? That way</li>
+</ul>
+<p>you can flag any issues before I get too far into detailed design."</p>
+<h3 id="when-there-are-too-many-stakeholders">When there are too many stakeholders</h3>
+<ul>
+<li>✅ DO SAY: "This is a lot of stakeholders. Can we identify who needs to be involved in decisions vs who</li>
+</ul>
+<p>just needs to be informed? Maybe we have a core group of 3–4 people for active involvement, and the rest</p>
+<p>get email updates?"</p>
+<p>Then create tiers:</p>
+<ul>
+<li><strong>Tier 1 — Core team</strong> (involved in all decisions)</li>
+<li><strong>Tier 2 — Key stakeholders</strong> (involved at milestones)</li>
+<li><strong>Tier 3 — Informed</strong> (get email updates, no active involvement)</li>
+</ul>
+<h3 id="closing-the-call">Closing the call</h3>
+<blockquote><p>"This is super helpful. I'm going to clean this up and share it with the team by [date]. If anyone sees</p>
+<p>something that doesn't look right, they can flag it before [date + 48hrs]. After that, any changes will</p>
+<p>need to go through the team to make sure we're all aligned on impact to timeline and scope. Does that</p>
+<p>work?"</p></blockquote>
+<span id="c1-frameworks"></span>
+<h2 id="frameworks">Frameworks</h2>
+<h3 id="action-plan-what-to-do-right-now">Action plan — what to do right now</h3>
+<p><strong>This week</strong></p>
+<p><strong>Day 1</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Customize the one-pager template for your context/team/company</li>
+<li><input type="checkbox" disabled > Identify 1 upcoming project to test this on (or use a current one)</li>
+</ul>
+<p><strong>Day 2</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Do the research phase on that project (look through existing docs)</li>
+<li><input type="checkbox" disabled > Draft your pre-meeting email to the PM</li>
+</ul>
+<p><strong>Day 3</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Send the pre-meeting email (48 hours before your requirements session)</li>
+<li><input type="checkbox" disabled > Book the requirements session</li>
+</ul>
+<p><strong>Day 4–5</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Review your conversation scripts</li>
+<li><input type="checkbox" disabled > Prepare your specific questions based on what you found (or didn't find)</li>
+</ul>
+<p><strong>Day 6</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Conduct the requirements session</li>
+<li><input type="checkbox" disabled > Fill out the one-pager together</li>
+</ul>
+<p><strong>Day 7</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Clean up and share the one-pager with stakeholders</li>
+</ul>
+<p><strong>The goal</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Use the one-pager on 1–3 projects</li>
+<li><input type="checkbox" disabled > Refine it based on what works/doesn't for your context</li>
+<li><input type="checkbox" disabled > Document what worked well and what didn't</li>
+</ul>
+<h3 id="am-i-really-ready-diagnostic-checklist">"Am I really ready?" diagnostic checklist</h3>
+<ul class="task">
+<li><input type="checkbox" disabled > <strong>Can I explain this project to a stranger in 2 minutes?</strong> If no, you don't understand it well enough yet.</li>
+<li><input type="checkbox" disabled > <strong>If someone asks "why are we doing this project?" can I answer with a specific business metric?</strong> If no, you don't understand the business context.</li>
+<li><input type="checkbox" disabled > <strong>Do I know what "done" looks like?</strong> If no, you need more clarity on scope and success metrics.</li>
+</ul>
+<h3 id="decision-trees-for-common-scenarios">Decision trees for common scenarios</h3>
+<p><strong>"What if my PM gets defensive when I ask for requirements?"</strong></p>
+<p>Frame it as collaboration, not criticism:</p>
+<ul>
+<li>❌ "You didn't give me enough information."</li>
+<li>✅ "I want to make sure I have everything I need to design confidently. I've put together a template we can</li>
+</ul>
+<p>fill out together so we're aligned."</p>
+<p><strong>"What if my company doesn't work this way?"</strong></p>
+<p>Every company is different, but the principle stays the same: <strong>you need certain information to design well.</strong></p>
+<p>Adapt the format:</p>
+<ul>
+<li>If your company has existing templates, merge this into those</li>
+<li>If your PM already has documentation, extract from it into your one-pager</li>
+<li>If your company is very informal, make your version lighter</li>
+</ul>
+<p>The one-pager is a tool. Modify it to fit your culture and team.</p>
+<p><strong>"What if I'm too junior to push back?"</strong></p>
+<p>You're not pushing back. You're asking questions to do your job well.</p>
+<ul>
+<li>❌ "I'm pushing back on unclear requirements."</li>
+<li>✅ "I'm asking clarifying questions so I can deliver great work."</li>
+</ul>
+<p>If you're genuinely uncomfortable, involve your manager:</p>
+<blockquote><p>"I want to make sure I'm getting the right information before starting [project]. Can you review my</p>
+<p>requirements one-pager and let me know if I'm missing anything?"</p></blockquote>
+<p><strong>"How do I handle it when I'm just told to execute a solution?"</strong></p>
+<p>Use the hypothesis section. You're not saying no — you're (1) documenting it as a hypothesis, (2) noting it</p>
+<p>needs validation, (3) exploring it alongside other potential solutions. If they insist you ONLY design their</p>
+<p>solution, use the "explore 1–2 alternatives" script.</p>
+<p><strong>"What if everything is an assumption and nothing is validated?"</strong></p>
+<p>Common at startups / new features. Use the three options above (flag the risk, propose scrappy validation,</p>
+<p>or document the risk if there's no time). Documenting protects you if the project fails.</p>
+<hr>
+<span id="course-2--know-exactly-what-youre-designing"></span>
+<h1 id="course-2-know-exactly-what-you-re-designing">Course 2 — Know exactly what you're designing</h1>
+<h2 id="do-i-have-enough-info-scope-readiness-checklist">"Do I Have Enough Info?" Scope Readiness Checklist</h2>
+<p><em>A quick way to know whether you can start designing, or whether you need to run the 7-Step Scope Funnel.</em></p>
+<p>👌 If most are <strong>YES</strong> → you have enough scope</p>
+<p>⚠️ If many are <strong>NO</strong> → you need the 7-Step Scope Funnel</p>
+<p><strong>Scope boundaries</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Do I know exactly which flows, steps, screens, or tasks are in focus?</li>
+<li><input type="checkbox" disabled > Do I know what's explicitly out of scope?</li>
+<li><input type="checkbox" disabled > Do I feel confident I'm not being asked to "fix the whole product"?</li>
+</ul>
+<p><strong>Prioritisation rationale</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Has the PM shared <em>why</em> this area (and not others) was chosen?</li>
+<li><input type="checkbox" disabled > Is the prioritisation grounded in evidence, structured reasoning, or a transparent method?</li>
+<li><input type="checkbox" disabled > Would I be able to explain this choice to someone else?</li>
+</ul>
+<p><strong>Dependencies + constraints</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Do I know what systems, teams, tools, or flows influence this problem?</li>
+<li><input type="checkbox" disabled > Do I know what might block or limit the design?</li>
+<li><input type="checkbox" disabled > Have engineering or PM clarified hidden dependencies?</li>
+</ul>
+<p><strong>Alignment with problem</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Has the team agreed on where the problem likely lives?</li>
+<li><input type="checkbox" disabled > Is everyone talking about the same part of the experience?</li>
+<li><input type="checkbox" disabled > Is there shared understanding and no ambiguous interpretations?</li>
+</ul>
+<p><strong>Designer confidence check</strong> (this is about your gut)</p>
+<ul class="task">
+<li><input type="checkbox" disabled > Do I feel confident I know where to start my discovery/design work?</li>
+<li><input type="checkbox" disabled > Could I draw a box around the part of the product I'm responsible for?</li>
+<li><input type="checkbox" disabled > Do I know what I am <em>not</em> responsible for?</li>
+<li><input type="checkbox" disabled > Could I begin mapping flows without guessing?</li>
+<li><input type="checkbox" disabled > Does the scope feel manageable, not vague or giant?</li>
+</ul>
+<p><strong>Scope applicability pre-check</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Is this <em>not</em> a tiny project? (A small tweak may not need the full funnel.)</li>
+<li><input type="checkbox" disabled > Is this <em>not</em> a 0-1 discovery project? (Brand-new work won't have existing flows to scope against, and lack of clarity is expected.)</li>
+</ul>
+<h3 id="simple-rule-of-thumb">⭐ Simple rule of thumb</h3>
+<p>If you can answer <em>"What part of the experience are we changing, and why?"</em> without guessing → **you have</p>
+<p>enough scope.<strong> If you hesitate — "I think maybe…", "It could be…", "Probably somewhere around…" — </strong>run the</p>
+<p>7-Step Scope Funnel.**</p>
+<h2 id="the-7-step-scope-funnel">The 7-Step Scope Funnel</h2>
+<p><strong>Step 1 — Start with the business problem</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Have you clearly identified the business metric or outcome that is underperforming?</li>
+</ul>
+<p><strong>Step 2 — Translate the business problem into use cases</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Have you listed the use cases / actions the user takes connected to this business problem?</li>
+<li><input type="checkbox" disabled > Do the use cases capture all likely areas of the product where the problem might exist?</li>
+</ul>
+<p><strong>Step 3 — Map tasks and flows within each use case</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Have you broken down each use case into step-by-step flows?</li>
+<li><input type="checkbox" disabled > Can you see specific steps or touchpoints where friction could happen?</li>
+</ul>
+<p><strong>Step 4 — Identify possible pain/friction points</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Have you hypothesized all potential friction points in each flow?</li>
+<li><input type="checkbox" disabled > Did you use heuristics, analytics, past patterns, stakeholder input, and workshop insights?</li>
+<li><input type="checkbox" disabled > Are these clearly documented as <em>hypotheses</em>, not confirmed problems?</li>
+</ul>
+<p><strong>Step 5 — Prioritize areas for project scope</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Have you narrowed to specific flows or steps to focus on?</li>
+<li><input type="checkbox" disabled > Did you apply prioritization criteria (business impact, user pain, feasibility, confidence)?</li>
+<li><input type="checkbox" disabled > Have you picked a template to communicate what's in and out of scope?</li>
+</ul>
+<p><strong>Step 6 — Map dependencies and edges</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Have you identified all systems, tools, and interfaces connected to each step?</li>
+<li><input type="checkbox" disabled > Have you involved PMs, engineers, or domain experts to verify dependencies?</li>
+</ul>
+<p><strong>Step 7 — Validate assumptions with stakeholders</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Have you shared your journey/flow map with key stakeholders?</li>
+<li><input type="checkbox" disabled > Have you adjusted boundaries based on their feedback?</li>
+<li><input type="checkbox" disabled > Is everyone aligned on where research and design efforts will focus?</li>
+</ul>
+<p><strong>Final check — provisional problem scope</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Can you clearly describe the territory for discovery?</li>
+<li><input type="checkbox" disabled > Do you know where to start digging and designing without trying to fix the entire product?</li>
+</ul>
+<h2 id="scope-examples">Scope examples</h2>
+<p><strong>The pattern: prioritisation → scope.</strong> Identify the #1 driver of the problem; that becomes the in-scope</p>
+<p>area, and everything else is explicitly out.</p>
+<h3 id="prioritisation-driven-examples">Prioritisation-driven examples</h3>
+<p><strong>B2B SaaS — Analytics dashboard</strong> ("overwhelming / hard to understand")</p>
+<ul>
+<li>Prioritisation reveals filtering is the #1 driver of confusion.</li>
+<li><strong>Scope:</strong> Improve the filtering system — filter panel, controls, default states, how filters apply.</li>
+<li><strong>Out of scope:</strong> Chart redesigns, exports, visual styling.</li>
+</ul>
+<p><strong>Fintech — Money transfers</strong> (success rates dropped)</p>
+<ul>
+<li>Prioritisation reveals most failures happen at the recipient selection step.</li>
+<li><strong>Scope:</strong> Redesign recipient selection — search, suggestions, validation, confirmation.</li>
+<li><strong>Out of scope:</strong> Conversion UI, notifications, historical receipts.</li>
+</ul>
+<p><strong>Marketplace — Seller onboarding</strong> (not enough sellers finish)</p>
+<ul>
+<li>Prioritisation reveals most drop-off is at adding inventory/photos.</li>
+<li><strong>Scope:</strong> Improve inventory upload — photo steps, validation, drafts, mobile flow.</li>
+<li><strong>Out of scope:</strong> Bank setup, business info form.</li>
+</ul>
+<h3 id="scope-by-size-validated-problems-deliverables">Scope by size (validated problems → deliverables)</h3>
+<p><strong>LARGE (multiple flows) — Team onboarding failure → early churn</strong></p>
+<ul>
+<li>Validated problems: users don't know what "finishing" onboarding means; invites not accepted;</li>
+</ul>
+<p>integrations confusing.</p>
+<ul>
+<li>Evidence: 57% drop-off during integration setup; 40% of invites never accepted; interviews.</li>
+<li>Will design: 12–16 screens across onboarding; checklist redesign; integration setup UI; invite &amp;</li>
+</ul>
+<p>permissions screens; first-activation walkthrough.</p>
+<ul>
+<li>States: empty / progress / completed; integration errors; invite pending/accepted/expired.</li>
+<li>Flows: new user onboarding, invite, integration setup, first success.</li>
+<li>Components: checklist module, progress bar, invite panel, integration cards.</li>
+<li>Exclusions: billing screens, feature adoption analytics.</li>
+<li>Deliverables: mid-fi flows, high-fi UI, prototype, handoff specs.</li>
+</ul>
+<p><strong>MEDIUM (one flow) — Support agents slow to resolve tickets</strong></p>
+<ul>
+<li>Validated problem: agents can't triage or understand ticket context quickly.</li>
+<li>Evidence: 30+ sec delay loading "customer history"; "I don't know what happened before me"; tag/priority confusion.</li>
+<li>Will design: updated ticket list, ticket detail view, improved context panel, workflow actions (reply/tag/escalate).</li>
+<li>States: loading, error, expanded/collapsed context, keyboard shortcuts.</li>
+<li>Flows: triage, resolution, quick actions.</li>
+<li>Components: ticket card, priority/tag chips, context sidebar.</li>
+<li>Exclusions: supervisor dashboards, customer-facing forms.</li>
+<li>Deliverables: mid-fi flow, high-fi dashboard UI, prototype, interaction annotations.</li>
+</ul>
+<p><strong>SMALL (single screen + small feature) — Payment retry improvements</strong></p>
+<ul>
+<li>Validated problem: users don't understand why payment failed or what to do next.</li>
+<li>Evidence: only 12% retry after failure; 30% of failures become support tickets; error message not understood.</li>
+<li>Will design: payment error state, retry CTA layout, short "next steps" explanation, optional inline "update card" link.</li>
+<li>States: error, retry loading, retry success, retry failed.</li>
+<li>Flows: retry flow, update-card mini-flow.</li>
+<li>Components: error message widget, retry button, tooltip.</li>
+<li>Exclusions: pricing, full checkout, subscription management.</li>
+<li>Deliverables: 3–5 screens/states, high-fi UI, interaction spec, handoff docs.</li>
+</ul>
+<h2 id="scope-pushback-checklist">Scope pushback checklist</h2>
+<p>Use this to spot when scope needs challenging.</p>
+<p><strong>1. Scope not grounded in logic/evidence</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > No clear link to measurable business metrics (conversion, retention, activation)</li>
+<li><input type="checkbox" disabled > Not supported by quantitative data (analytics, funnel drop-offs, usage, tickets, A/B tests)</li>
+<li><input type="checkbox" disabled > Not supported by qualitative insights (interviews, usability testing, feedback, NPS)</li>
+<li><input type="checkbox" disabled > No transparent prioritisation method applied (RICE, ICE, MoSCoW, Opportunity Solution Tree, etc.)</li>
+</ul>
+<p><strong>2. Scope is too broad</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Covers more than the actual problem requires</li>
+<li><input type="checkbox" disabled > You're asked to redesign/investigate areas unrelated to the core problem</li>
+</ul>
+<p><strong>3. Scope is too narrow</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Focuses on a small part while ignoring upstream/downstream steps that contribute to the problem</li>
+<li><input type="checkbox" disabled > Fixing the scoped area alone won't impact the overall user/business problem</li>
+</ul>
+<p><strong>4. Scope ignores technical/product dependencies</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > Assumes redesigns are possible without considering backend limits, integrations, or other teams</li>
+<li><input type="checkbox" disabled > May be impossible without changes in dependent systems or teams</li>
+<li><input type="checkbox" disabled > Constraints/sequencing (backend readiness, compliance, legal, dependencies) not considered</li>
+</ul>
+<span id="boundary-confirmation-scripts"></span>
+<h2 id="boundary-confirmation-scripts-1-8">Boundary confirmation scripts (1–8)</h2>
+<p><strong>How to use these scripts:</strong></p>
+<ol>
+<li>Choose the script that matches your specific boundary confusion</li>
+<li>Customize the bracketed sections with your project details</li>
+<li>Send via email or use in meetings — <strong>having it in writing is key</strong></li>
+<li>Wait for confirmation before starting design work</li>
+<li>Reference the confirmed boundaries if scope questions arise later</li>
+</ol>
+<h3 id="script-1-clarifying-what-s-included-vs-excluded-template-1">Script 1 — Clarifying what's included vs. excluded (template 1)</h3>
+<p><em>When to use:</em> broad request like "redesign the dashboard" or "improve checkout."</p>
+<blockquote><p>"Just to make sure I'm focused on the right things — when you say [restate their request], I want to</p>
+<p>confirm what's in scope versus what we're saving for later.</p>
+<p><strong>What I understand we're tackling:</strong> [list included items]</p>
+<p><strong>What I'm assuming we're NOT doing in this phase:</strong> [list excluded items]</p>
+<p>Does that split make sense, or would you adjust those boundaries?"</p></blockquote>
+<h3 id="script-2-clarifying-what-s-included-vs-excluded-template-2-written-scope-doc">Script 2 — Clarifying what's included vs. excluded (template 2 / written scope doc)</h3>
+<p>A fuller written format to document scope:</p>
+<ul>
+<li><strong>Business problem:</strong> …</li>
+<li><strong>User use cases connected to this problem:</strong> …</li>
+<li><strong>Flows connected to these use cases:</strong> …</li>
+<li><strong>What's included (provisional scope):</strong> …</li>
+<li><strong>What's not included:</strong> …</li>
+<li><strong>Signals that suggest this area:</strong> analytics / support data / heuristics / past patterns / stakeholder input</li>
+<li><strong>Dependencies / unknowns:</strong> …</li>
+<li><strong>Why this is the scope (rationale):</strong> …</li>
+<li><strong>Confidence level:</strong> High / Medium / Low</li>
+</ul>
+<h3 id="script-3-defining-specific-deliverables">Script 3 — Defining specific deliverables</h3>
+<blockquote><p>"To set clear expectations, let me confirm what you'll receive from me by [deadline]:</p>
+<p><strong>Design artifacts I'll deliver:</strong> [e.g., wireframes for 5 screens; interactive prototype; final designs with handoff specs]</p>
+<p><strong>What won't be included:</strong> [e.g., detailed user research; admin features]</p>
+<p>Does this match what you were expecting?"</p></blockquote>
+<h3 id="script-4-confirming-screen-flow-boundaries">Script 4 — Confirming screen/flow boundaries</h3>
+<blockquote><p>"I want to make sure I design the right screens and flows. Based on our conversation, I'm planning to focus on:</p>
+<p><strong>User journey:</strong> [path]</p>
+<p><strong>Specific screens I'll design:</strong> 1. … 2. … 3. …</p>
+<p><strong>Screens I'm NOT designing:</strong> [excluded]</p>
+<p><strong>Flow entry/exit points:</strong> Users start at [X], end at [Y].</p>
+<p>Is this the right scope, or should I adjust any of these boundaries?"</p></blockquote>
+<h3 id="script-5-timeline-and-phase-boundaries">Script 5 — Timeline and phase boundaries</h3>
+<blockquote><p>"Let me confirm what we're solving now versus what we're parking for later phases:</p>
+<p><strong>Phase 1 (now):</strong> [objectives &amp; deliverables]; Timeline: [dates]</p>
+<p><strong>Future phases (not yet):</strong> [items saved for later]</p>
+<p><strong>The decision point:</strong> After Phase 1, we'll [review/test/build].</p>
+<p>Does this phasing approach work for you?"</p></blockquote>
+<h3 id="script-6-handling-scope-creep-during-project">Script 6 — Handling scope creep during project</h3>
+<blockquote><p>"I want to make sure I handle this request properly. This [new request] sounds like it's outside our</p>
+<p>original scope of [restate original scope].</p>
+<p><strong>Options:</strong></p>
+<ol>
+<li><strong>Add to current scope:</strong> extends timeline by [estimate] because [reason]</li>
+<li><strong>Save for next phase:</strong> complete original scope first, then tackle as follow-up</li>
+<li><strong>Replace something:</strong> swap for [original item] if higher priority</li>
+</ol>
+<p>Which approach works best for your timeline and priorities?"</p></blockquote>
+<h3 id="script-7-technical-constraint-boundaries">Script 7 — Technical constraint boundaries</h3>
+<blockquote><p>"Before I start designing, I want to confirm the technical boundaries:</p>
+<p><strong>What I can work with:</strong> [current system capabilities; available components/patterns; platform constraints]</p>
+<p><strong>What would require additional development:</strong> [new requirements; integrations; custom components]</p>
+<p>Should I design within the current technical constraints, or are we open to additional development work?"</p></blockquote>
+<h3 id="script-8-quick-boundary-confirmation">Script 8 — Quick boundary confirmation</h3>
+<p><em>When to use:</em> smaller projects or limited time.</p>
+<blockquote><p>"Quick scope check: I'm designing [specific deliverable] for [specific user group] to solve [specific</p>
+<p>problem]. I'm NOT designing [specific exclusions]. If that doesn't match what you had in mind, let me know</p>
+<p>by [date] so I can adjust before diving in."</p></blockquote>
+<hr>
+<span id="course-3--articulate-a-clear-design-problem"></span>
+<h1 id="course-3-articulate-a-clear-design-problem">Course 3 — Articulate a clear design problem</h1>
+<span id="design-brief-formats"></span>
+<h2 id="7-design-brief-formats">7 design brief formats</h2>
+<p>Pick the one that fits your project.</p>
+<p><strong>1. Problem statement</strong></p>
+<ul>
+<li><strong>Who</strong> is affected? [user type/group]</li>
+<li><strong>What</strong> is the problem? [what users can't do or struggle with]</li>
+<li><strong>Where</strong> does it occur? [location in product/journey]</li>
+<li><strong>When</strong> does it occur? [context/trigger]</li>
+<li><strong>Why</strong> does it occur? [root cause]</li>
+<li><strong>Why</strong> is this important? [impact on users and business]</li>
+</ul>
+<p><strong>2. User need statement</strong></p>
+<blockquote><p><strong>[User type]</strong> needs <strong>[specific need]</strong> in order to accomplish <strong>[goal]</strong>.</p></blockquote>
+<ul>
+<li><strong>Context:</strong> [when/where the need arises]</li>
+<li><strong>Current pain points:</strong> [what makes it difficult now]</li>
+<li><strong>Success looks like:</strong> [what it means when the need is met]</li>
+</ul>
+<p><strong>3. Opportunity statement</strong></p>
+<ul>
+<li><strong>The opportunity:</strong> [what could be improved or enhanced]</li>
+<li><strong>Current state:</strong> [what's working fine but could be better]</li>
+<li><strong>Desired state:</strong> [what the enhanced experience could look like]</li>
+<li><strong>Why this matters:</strong> [potential user or business value]</li>
+</ul>
+<p><strong>4. User story</strong></p>
+<blockquote><p><strong>As a</strong> [user type], <strong>I want to</strong> [action/feature], <strong>So that</strong> [benefit/value].</p></blockquote>
+<ul>
+<li><strong>Acceptance criteria:</strong> [requirement 1–4]</li>
+<li><strong>Constraints:</strong> [technical, timeline, or scope limitations]</li>
+</ul>
+<p><strong>5. Principles-led design brief</strong> (for broad projects)</p>
+<ul>
+<li><strong>Project/Feature:</strong> [what you're designing]</li>
+<li><strong>Core principles (usually 4–7):</strong> [Principle name] — [what it means in practice] × 4–7</li>
+</ul>
+<p><strong>6. Usability improvement</strong></p>
+<ul>
+<li><strong>Current state:</strong> [what exists now and why it's problematic]</li>
+<li><strong>Usability issues:</strong> Violates [heuristic]: [how] × (several)</li>
+<li><strong>Improved state:</strong> [what better usability looks like]</li>
+<li><strong>Expected impact:</strong> [what should improve / benefits]</li>
+<li><strong>Constraints (optional):</strong> [technical/timeline/scope]</li>
+</ul>
+<p><strong>7. Hypothesis statement</strong></p>
+<blockquote><p><strong>We believe that</strong> [specific change] <strong>for</strong> [user group] <strong>will result in</strong> [desired outcome] <strong>because</strong> [reasoning/assumptions].</p></blockquote>
+<ul>
+<li><strong>We believe that</strong> — the change/approach (keep broad enough not to lock into one design)</li>
+<li><strong>For</strong> — the specific user segment (precise, not just "users")</li>
+<li><strong>Will result in</strong> — measurable outcome (include metrics if you have them)</li>
+<li><strong>Because</strong> — assumptions about why this will work</li>
+<li><em>Optional:</em> <strong>Biggest risks</strong> / <strong>Mitigation</strong></li>
+</ul>
+<h2 id="design-brief-examples">Design brief examples</h2>
+<details>
+<summary><strong>Problem statement examples</strong></summary>
+<p><strong>Payment issues</strong> — Who: shoppers at checkout · What: can't complete payment when card fails and don't know</p>
+<p>why or what to do · Where: payment step · When: card declined/expired/insufficient funds · Why: generic</p>
+<p>error messages don't guide users · Impact: cart abandonment, lost revenue.</p>
+<p><strong>Support tickets</strong> — Who: agents managing multiple tickets · What: lose track of what needs attention,</p>
+<p>can't prioritize · Where: support dashboard/ticket list · When: &gt;10 active tickets or switching views ·</p>
+<p>Why: no visual urgency differentiation, unclear status, no quick context · Impact: slow resolution, missed SLAs.</p>
+<p><strong>Team invites</strong> — Who: business account owners inviting teammates · What: can't figure out how to invite or</p>
+<p>set permissions · Where: team management settings · When: setup / adding members · Why: invite flow hidden,</p>
+<p>confusing permissions, no feedback on pending invites · Impact: underutilized accounts.</p>
+</details>
+<details>
+<summary><strong>User need examples</strong></summary>
+<ul>
+<li>"Shoppers need a clear way to understand and fix payment errors so they can successfully complete checkout."</li>
+<li>"Support agents need a clear view of which tickets require immediate attention so they can prioritize and meet response-time commitments."</li>
+<li>"Business account admins need a simple way to invite team members and assign access levels so they can quickly onboard their team."</li>
+</ul>
+</details>
+<details>
+<summary><strong>Opportunity statement examples</strong></summary>
+<p><strong>Payment confirmation</strong> — enhance a basic "Payment successful" message with order details, delivery</p>
+<p>estimate, next steps. Current: functional. Desired: rich, confidence-building. Why: turn a functional</p>
+<p>moment into a delightful one.</p>
+<p><strong>Support context</strong> — surface customer context (history, tier, common issues) right in the ticket view.</p>
+<p>Current: accessible but requires clicks. Desired: proactively surfaced. Why: better service and efficiency.</p>
+<p><strong>Team growth</strong> — celebrate team milestones and suggest collaboration features at invite time. Current:</p>
+<p>transactional. Desired: celebratory. Why: increase feature adoption and retention.</p>
+</details>
+<details>
+<summary><strong>User story examples</strong></summary>
+<p><strong>Payment</strong> — As a shopper, I want to see a specific error code and explanation with a pre-filled retry</p>
+<p>form, so that I can fix the issue and complete my purchase immediately. AC: specific reason shown; retry</p>
+<p>pre-fills details; alternative payment methods displayed; success shows order number + delivery estimate.</p>
+<p><strong>Support</strong> — As a support agent, I want a "Needs Attention" section pinned at the top showing tickets</p>
+<p>breaching SLA in the next 2 hours, so that I can address urgent issues first. AC: section above main list;</p>
+<p>color-coded (red &lt;30 min, orange &lt;2 hr); preview shows customer/issue/time; click opens without leaving view.</p>
+<p><strong>Team invites</strong> — As an admin, I want an "Invite Team" button on my dashboard opening a modal with email</p>
+<p>input and three permission options, so that I can add members without navigating to settings. AC: button</p>
+<p>top-right; modal with email + permission dropdown; one-line permission descriptions; pending invites with</p>
+<p>"Resend"; success confirmation.</p>
+</details>
+<details>
+<summary><strong>Principles-led examples</strong></summary>
+<p><strong>Checkout redesign (broad):</strong> Trust at every step · Progress is sacred · Clarity over cleverness ·</p>
+<p>Mobile-first thinking.</p>
+<p><strong>Payment error handling (specific):</strong> Clarity over brevity · Preserve user progress · Assume good intent ·</p>
+<p>Enable quick recovery.</p>
+<p><strong>Support dashboard (specific):</strong> Urgent is obvious · Context before clicking · Reduce cognitive load ·</p>
+<p>Respect agent expertise.</p>
+</details>
+<details>
+<summary><strong>Usability improvement examples</strong></summary>
+<p><strong>Payment</strong> — Current: "Payment failed", must re-enter all card details. Violates Error Prevention &amp;</p>
+<p>Recovery, User Control &amp; Freedom, Recognition over Recall; poor feedback. Improved: specific messages,</p>
+<p>pre-filled retry, clear next steps. Impact: faster understanding, more retries, fewer support contacts.</p>
+<p>Constraints: must work with gateway error codes; can't store card data; two-week timeline.</p>
+<p><strong>Support</strong> — Current: flat list, no hierarchy, must open each ticket. Violates Visual Hierarchy,</p>
+<p>Recognition over Recall; poor IA; inefficient. Improved: priority indicators, "Needs Attention" section,</p>
+<p>preview cards, status badges. Impact: faster triage, fewer missed urgent tickets. Constraints: existing</p>
+<p>design system; can't change data structure; must work with current sort/filter.</p>
+<p><strong>Team invites</strong> — Current: buried in Settings → Team → Advanced; "Role A/B/C"; no pending feedback.</p>
+<p>Violates Visibility of System Status, Match with Real World; poor discoverability. Improved: prominent</p>
+<p>button, renamed Admin/Editor/Viewer with descriptions, pending invites shown. Impact: easier to find,</p>
+<p>clearer permissions, higher adoption. Constraints: can't change backend permissions; backward compatible;</p>
+<p>limited dashboard space.</p>
+</details>
+<details>
+<summary><strong>Hypothesis examples</strong></summary>
+<p><strong>Payment</strong> — We believe clearer error explanations + easier retry, for shoppers whose payment fails, will</p>
+<p>reduce cart abandonment 30% and raise retry from 33%→50%, because users abandon from confusion not</p>
+<p>inability to pay. Risks: they actually can't pay; detailed errors expose sensitive info. Mitigation: track</p>
+<p>error types → retries; user test messages; A/B test.</p>
+<p><strong>Support</strong> — We believe more visible urgent tickets + upfront context, for agents managing 15+ tickets</p>
+<p>daily, will speed resolution and improve SLA confidence, because agents struggle with prioritization not</p>
+<p>capacity. Risks: pressure without outcomes; agents keep own system. Mitigation: customization; monitor</p>
+<p>sentiment alongside metrics.</p>
+<p><strong>Team invites</strong> — We believe a more discoverable invite + clearer permissions, for admins setting up</p>
+<p>teams, will drop single-user accounts 40%→&lt;25% and cut time-to-first-invite 7 days→&lt;2, because admins want</p>
+<p>to invite but are blocked by usability. Risks: intentional waiting; simplified permissions frustrate power</p>
+<p>users. Mitigation: optional advanced permissions; survey 30-day single-user accounts; soft launch to 20%.</p>
+</details>
+<h2 id="alignment-approaches">Alignment approaches</h2>
+<p>Alignment isn't sign-off or permission — it's making sure you and your PM haven't misunderstood each other.</p>
+<h3 id="approach-1-quick-alignment-session-10-15-min">Approach 1 — Quick alignment session (10–15 min)</h3>
+<p><em>When:</em> complex projects, multiple stakeholders, or when you need real-time discussion.</p>
+<ul>
+<li><strong>Set up:</strong> invite the team, share the brief and discovery method up front, "no prep needed."</li>
+<li><strong>Run it:</strong> open (1 min, explain why + why it matters) → walk through the brief and your reasoning (3–5</li>
+</ul>
+<p>min) → get feedback (5–8 min) → close (2 min, repeat agreed brief, set a 48-hr flag window).</p>
+<ul>
+<li><strong>If they agree:</strong> document and share; move forward.</li>
+<li><strong>If they disagree:</strong> listen fully; ask "help me understand — what do you think the problem is instead?</li>
+</ul>
+<p>What makes you think that? Do you have data?" Don't feel obliged to change the brief in the meeting —</p>
+<p>take it away and come back.</p>
+<ul>
+<li><strong>If you disagree:</strong> explain your reasoning with data ("support tickets showed this 3× more…").</li>
+<li><strong>If stuck:</strong> offer options — more discovery, split into two projects, or test both; escalate to</li>
+</ul>
+<p>PM/director if it's a strategic decision.</p>
+<ul>
+<li><strong>Follow-up (24–48 hrs):</strong> send revised brief, note what changed and why, set an EOD deadline for concerns.</li>
+</ul>
+<h3 id="approach-2-informal-alignment-slack-email">Approach 2 — Informal alignment (Slack/email)</h3>
+<p><em>When:</em> smaller projects, tight timelines, or busy stakeholders.</p>
+<blockquote><p><strong>Slack:</strong> "Hey [PM] 👋 I've drafted the design brief for [project] based on [what you learned]. Wanted to</p>
+<p>run it by you before I start designing. <strong>Design brief:</strong> [paste]. <strong>How I got here:</strong> [1–2 sentences].</p>
+<p>Does this match what we discussed? Moving forward unless you flag concerns by EOD [day]."</p>
+<p><strong>Email (more formal):</strong> subject "Design Brief for [Project] — Alignment Check"; include the brief, "how I</p>
+<p>arrived here" (2–3 sentences with evidence), "why this matters" (prevents rework), and next steps with a</p>
+<p>deadline.</p></blockquote>
+<h3 id="approach-3-pm-1-on-1-recommended-for-every-project">Approach 3 — PM 1-on-1 (recommended for every project)</h3>
+<p><em>When:</em> always — even if you also do team alignment, talk to your PM first.</p>
+<p>Why it's critical: PMs are your closest collaborator; catches misalignment early; shows respect (no</p>
+<p>blindsiding in a group); lets you refine before it's "official."</p>
+<ul>
+<li><strong>Set up (Slack):</strong> "Got a minute? I've drafted the brief for [project]; before I share it broadly, want</li>
+</ul>
+<p>to run it by you. Can we grab 10 min today/tomorrow?"</p>
+<ul>
+<li><strong>In the conversation:</strong> share the brief + how you got there → ask "does this match your understanding?"</li>
+<li><strong>If misaligned:</strong> "It sounds like we understood the problem differently. When you said [earlier], what</li>
+</ul>
+<p>did you mean? Because I interpreted it as [X]." Clarify and update.</p>
+<ul>
+<li><strong>Close:</strong> confirm you're aligned, then share with the wider team.</li>
+</ul>
+<span id="problem-extraction-when-youre-handed-a-solution"></span>
+<h2 id="problem-extraction-when-you-re-handed-a-solution">Problem extraction — when you're handed a solution</h2>
+<p>Sometimes you're handed a fully-formed solution instead of a problem. Reverse-engineer the user problem.</p>
+<blockquote><p><strong>External asset:</strong> The <strong>Problem Extraction Framework FigJam template</strong> lives outside this handbook</p>
+<p>(originally a Google Drive download). Use it to run the steps below on a board.</p></blockquote>
+<h3 id="do-i-need-to-extract-the-problem-pre-check">Do I need to extract the problem? (pre-check)</h3>
+<ul>
+<li><strong>Clarity of the solution:</strong> I fully understand the solution and its reasoning</li>
+<li><strong>Understanding of the business goal:</strong> the outcome is clear; success metrics defined and measurable</li>
+<li><strong>Understanding of the user:</strong> target user and journey stage well defined; the need it addresses is clear</li>
+<li><strong>Confidence in assumptions:</strong> clear data/research backs it; assumptions exposed and supported</li>
+</ul>
+<p><strong>Decision:</strong> If some of the above are <em>not</em> clear → run the reverse-engineering framework (you may have</p>
+<p>been handed a solution not backed by data or a true user problem). If most are clear and evidence-backed →</p>
+<p>you may skip it and move to designing/testing.</p>
+<h3 id="the-6-step-process-with-scripts">The 6-step process (with scripts)</h3>
+<p><strong>1. Playback the solution</strong></p>
+<blockquote><p>"Let me play this back in my own words so we're aligned on what the solution is before we dig in. What I'm</p>
+<p>hearing is that the proposed solution is: [your summary]. Is that right?"</p></blockquote>
+<p><strong>2. Connect to business goals</strong></p>
+<blockquote><ul>
+<li>"Can we walk through how this solution helps that user in that moment, and how that leads to the business outcome?"</li>
+<li>"What business outcome do you see this supporting?"</li>
+<li>"Which of our success metrics do you imagine this would influence the most?"</li>
+</ul></blockquote>
+<p><strong>3. Identify the user</strong></p>
+<blockquote><p>Intro: "Let's get clear on who this is for and the moment in their journey when this would matter most."</p>
+<ul>
+<li>"Who is this primarily for?" / "Which segment gets the most value?"</li>
+<li>"Where in their journey is this intended to help?" / "What's happening in their situation then?"</li>
+</ul></blockquote>
+<p><strong>4. Understand the chain of reasoning</strong></p>
+<blockquote><p>Intro: "Can we walk through how this helps that user, and how that leads to the business outcome?"</p>
+<p>Probes: "What do we expect the user to do differently? What change does that create that impacts our</p>
+<p>metric? What needs to be true for this to work?"</p></blockquote>
+<p><strong>5. Evidence check</strong></p>
+<blockquote><ul>
+<li>"Do we have research or data that supports parts of this reasoning?"</li>
+<li>"Are any parts based on past experiments, analytics, or feedback?"</li>
+<li>"Where are we confident, and where are we making assumptions? Which feel like educated guesses?"</li>
+</ul></blockquote>
+<p><strong>6. Pick your path</strong></p>
+<blockquote><p><strong>Path A — Move forward with the presumed need, explore additional solutions:</strong> "Based on what we've</p>
+<p>unpacked, we can move forward with this user need. I can design around this direction, or explore</p>
+<p>alternative solutions that solve the same need so we pick the strongest option."</p>
+<p><strong>Path B — Explore other user needs first</strong> (if assumptions are weak/contradictory/uncertain): "We also</p>
+<p>have the option to explore other user needs that may be driving this. If we choose the wrong need, we risk</p>
+<p>designing a solution that won't move the metrics, so exploring a few options could de-risk our direction."</p></blockquote>
+<h3 id="process-completion-checklist">Process completion checklist</h3>
+<ul>
+<li><strong>Playback:</strong> solution stated in my own words; stakeholder and I agree on what it is</li>
+<li><strong>Business alignment:</strong> intended outcome identified; connection to success metrics noted</li>
+<li><strong>User definition:</strong> target user defined; relevant journey moment described</li>
+<li><strong>Understand the chain:</strong> how it helps the user documented; how that leads to the outcome documented;</li>
+</ul>
+<p>assumptions listed</p>
+<ul>
+<li><strong>Evidence check:</strong> supporting data noted; unsupported assumptions identified; potential validation tests outlined</li>
+<li><strong>User need extraction:</strong> hidden need derived; stated as "As a [user], I need [need], so that [goal]"</li>
+<li><strong>Decision path:</strong> Path A or B clearly chosen; existing insights referenced to strengthen direction</li>
+</ul></body></html>

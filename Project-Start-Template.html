@@ -1,0 +1,253 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Project Start Template</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --fg:#1a1a1a; --muted:#666; --accent:#2563eb; --border:#e2e2e2; --bg:#fff; --code:#f4f4f5; }
+body { font-family:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.6; color:var(--fg); background:var(--bg); max-width:860px; margin:0 auto; padding:48px 24px; }
+h1 { font-size:2rem; border-bottom:2px solid var(--border); padding-bottom:.3em; }
+h2 { font-size:1.5rem; margin-top:2em; border-bottom:1px solid var(--border); padding-bottom:.2em; }
+h3 { font-size:1.2rem; margin-top:1.6em; }
+h4 { font-size:1.05rem; color:var(--muted); }
+a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+code { background:var(--code); padding:.15em .4em; border-radius:4px; font-size:.9em; }
+blockquote { border-left:4px solid var(--accent); margin:1em 0; padding:.5em 1em; background:#f8fafc;
+  color:#334155; border-radius:0 6px 6px 0; }
+table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.95em; }
+th,td { border:1px solid var(--border); padding:8px 12px; text-align:left; vertical-align:top; }
+th { background:#f8fafc; }
+hr { border:none; border-top:1px solid var(--border); margin:2em 0; }
+ul.task { list-style:none; padding-left:1.2em; }
+ul.task li input { margin-right:.5em; }
+details { margin:.6em 0; border:1px solid var(--border); border-radius:6px; padding:.4em .8em; }
+summary { cursor:pointer; font-weight:600; }
+li { margin:.2em 0; }
+</style>
+</head><body><h1 id="project-start-template-project-name">Project Start Template — [Project Name]</h1>
+<blockquote><p>A single doc to complete at the start of every project. It combines the requirements one-pager, scope</p>
+<p>boundaries, and design brief into one place so you can start designing without guessing.</p>
+<p><strong>How to use:</strong></p>
+<ol>
+<li>Copy this file for each new project and rename it.</li>
+<li>Fill in every <code>[bracket]</code>. Leave nothing vague.</li>
+<li>Anything you can't answer becomes an <strong>assumption with an owner</strong> (Section 7).</li>
+<li>Fill it out <em>with your PM</em> in a 30–45 min requirements session, then share for a 48-hour stakeholder review.</li>
+<li>Don't start detailed design until the <strong>Readiness check</strong> (Section 8) passes.</li>
+</ol>
+<p>See <strong>Team-Handbook.md</strong> for the scripts, checklists, and examples referenced throughout.</p></blockquote>
+<p><strong>Project:</strong> [Project Name]</p>
+<p><strong>Designer:</strong> [Your name]</p>
+<p><strong>PM / Partner:</strong> [PM name]</p>
+<p><strong>Date started:</strong> [date]</p>
+<p><strong>Status:</strong> ☐ Draft ☐ In review (until [date + 48h]) ☐ Confirmed</p>
+<hr>
+<h2 id="section-1-business-context-success-metrics">Section 1 — Business context &amp; success metrics</h2>
+<p><strong>What problem are we solving / opportunity we're pursuing?</strong></p>
+<p>[Describe the business problem or opportunity]</p>
+<p><strong>How does this support business goals?</strong></p>
+<p>[Link to a specific business objective]</p>
+<p><strong>What triggered this project?</strong></p>
+<p>[Event, data, complaint, strategy shift, etc.]</p>
+<p><strong>Success metrics</strong> — how will we know it worked?</p>
+<table><thead><tr>
+<th>Metric</th>
+<th>Current</th>
+<th>Target</th>
+<th>Timeline</th>
+<th>Who tracks post-launch</th>
+</tr></thead><tbody>
+<tr><td>[metric]</td><td>[current]</td><td>[target]</td><td>[by when]</td><td>[owner]</td></tr>
+</tbody></table>
+<blockquote><p>If no metric exists yet: "What metric would you expect to change if we're successful?" Define at least one.</p>
+<p>Ask to be included in reviewing results.</p></blockquote>
+<hr>
+<h2 id="section-2-users-problems">Section 2 — Users &amp; problems</h2>
+<p><strong>Who are the users?</strong></p>
+<p>[Specific user type(s)/segment(s) — not just "users"]</p>
+<p><strong>What do we know about them?</strong></p>
+<p>[Behaviors, context, existing research]</p>
+<p><strong>Problems (mark each validated vs. assumed):</strong></p>
+<table><thead><tr>
+<th>Problem</th>
+<th>Validated or Assumed?</th>
+<th>Evidence (if validated)</th>
+</tr></thead><tbody>
+<tr><td>[problem]</td><td>[Validated / Assumed]</td><td>[analytics / interviews / tickets / none]</td></tr>
+</tbody></table>
+<p><strong>What research exists?</strong></p>
+<p>[Links / summary. If none: note that we're designing on assumptions — see Section 7.]</p>
+<hr>
+<h2 id="section-3-scope-boundaries">Section 3 — Scope boundaries</h2>
+<blockquote><p>First run the readiness check: can you answer <em>"What part of the experience are we changing, and why?"</em></p>
+<p>without guessing? If not, run the 7-Step Scope Funnel (see handbook) before completing this section.</p></blockquote>
+<p><strong>What's IN scope (this phase):</strong></p>
+<ul>
+<li>[flow / screen / step / task]</li>
+<li>[flow / screen / step / task]</li>
+</ul>
+<p><strong>What's explicitly OUT of scope:</strong></p>
+<ul>
+<li>[excluded item]</li>
+<li>[excluded item]</li>
+</ul>
+<p><strong>Why this scope? (prioritisation rationale):</strong></p>
+<p>[Which driver of the problem is #1, and the evidence/method used to decide]</p>
+<p><strong>Deliverables I'll produce:</strong></p>
+<ul>
+<li>[e.g., mid-fi flows, high-fi UI, prototype, handoff specs]</li>
+</ul>
+<p><strong>Deliverables NOT included:</strong></p>
+<ul>
+<li>[e.g., detailed research, admin features]</li>
+</ul>
+<p><strong>Flow entry/exit points:</strong></p>
+<ul>
+<li>Users start at: [where]</li>
+<li>Users end at: [where]</li>
+</ul>
+<p><strong>Phases (if applicable):</strong></p>
+<ul>
+<li><strong>Phase 1 (now):</strong> [objectives] — timeline [dates]</li>
+<li><strong>Future phases:</strong> [parked items]</li>
+</ul>
+<p><strong>Confidence level:</strong> ☐ High ☐ Medium ☐ Low</p>
+<hr>
+<h2 id="section-4-constraints-dependencies-risks">Section 4 — Constraints, dependencies &amp; risks</h2>
+<p><strong>Technical constraints / what I can work with:</strong></p>
+<p>[Current capabilities, available components/patterns, platform constraints]</p>
+<p><strong>What would require additional development:</strong></p>
+<p>[New requirements, integrations, custom components]</p>
+<p><strong>Dependencies (systems, teams, tools, other flows):</strong></p>
+<p>[List — verify with PM/engineering]</p>
+<p><strong>Known risks:</strong></p>
+<ul>
+<li>[risk] → [mitigation or "monitor"]</li>
+<li>[risk] → [mitigation or "monitor"]</li>
+</ul>
+<hr>
+<h2 id="section-5-stakeholders-communication">Section 5 — Stakeholders &amp; communication</h2>
+<p><strong>Tier 1 — Core team</strong> (involved in all decisions): [names]</p>
+<p><strong>Tier 2 — Key stakeholders</strong> (involved at milestones): [names]</p>
+<p><strong>Tier 3 — Informed</strong> (email updates only): [names]</p>
+<p><strong>How do they want updates?</strong></p>
+<p>[Cadence / channel]</p>
+<p><strong>Review protocol:</strong></p>
+<p>Shared for review on [date]. Concerns flagged by [date + 48h]. After that, changes go through the change</p>
+<p>protocol (assess impact on scope &amp; timeline).</p>
+<hr>
+<h2 id="section-6-design-brief">Section 6 — Design brief</h2>
+<blockquote><p>Pick ONE format that fits this project. Delete the others. Guidance for each is in the handbook.</p>
+<p>Rule of thumb: <strong>Problem statement</strong> or <strong>User need</strong> for most projects; <strong>Hypothesis</strong> when testing a</p>
+<p>direction; <strong>Opportunity</strong> for enhancements; <strong>Principles-led</strong> for broad projects; <strong>User story</strong> for</p>
+<p>well-defined features; <strong>Usability improvement</strong> for fixing existing UX.</p></blockquote>
+<details open>
+<summary><strong>Option A — Problem statement</strong></summary>
+<ul>
+<li><strong>Who</strong> is affected? [user type/group]</li>
+<li><strong>What</strong> is the problem? [what users can't do / struggle with]</li>
+<li><strong>Where</strong> does it occur? [location in product/journey]</li>
+<li><strong>When</strong> does it occur? [context/trigger]</li>
+<li><strong>Why</strong> does it occur? [root cause]</li>
+<li><strong>Why</strong> is this important? [impact on users &amp; business]</li>
+</ul>
+</details>
+<details>
+<summary><strong>Option B — User need statement</strong></summary>
+<p><strong>[User type]</strong> needs <strong>[specific need]</strong> in order to accomplish <strong>[goal]</strong>.</p>
+<ul>
+<li><strong>Context:</strong> [when/where the need arises]</li>
+<li><strong>Current pain points:</strong> [what makes it hard now]</li>
+<li><strong>Success looks like:</strong> [what "met" looks like]</li>
+</ul>
+</details>
+<details>
+<summary><strong>Option C — Opportunity statement</strong></summary>
+<ul>
+<li><strong>The opportunity:</strong> [what could be improved]</li>
+<li><strong>Current state:</strong> [working, but could be better]</li>
+<li><strong>Desired state:</strong> [enhanced experience]</li>
+<li><strong>Why this matters:</strong> [user/business value]</li>
+</ul>
+</details>
+<details>
+<summary><strong>Option D — User story</strong></summary>
+<p><strong>As a</strong> [user type], <strong>I want to</strong> [action/feature], <strong>So that</strong> [benefit].</p>
+<ul>
+<li><strong>Acceptance criteria:</strong> [1] · [2] · [3] · [4]</li>
+<li><strong>Constraints:</strong> [technical/timeline/scope]</li>
+</ul>
+</details>
+<details>
+<summary><strong>Option E — Principles-led brief</strong></summary>
+<p><strong>Project/Feature:</strong> [what you're designing]</p>
+<p><strong>Core principles (4–7):</strong></p>
+<ol>
+<li><strong>[Principle]</strong> — [what it means in practice]</li>
+<li><strong>[Principle]</strong> — [what it means in practice]</li>
+<li><strong>[Principle]</strong> — [what it means in practice]</li>
+<li><strong>[Principle]</strong> — [what it means in practice]</li>
+</ol>
+</details>
+<details>
+<summary><strong>Option F — Usability improvement</strong></summary>
+<ul>
+<li><strong>Current state:</strong> [what exists and why it's problematic]</li>
+<li><strong>Usability issues:</strong> Violates [heuristic]: [how] · Violates [heuristic]: [how]</li>
+<li><strong>Improved state:</strong> [what better looks like]</li>
+<li><strong>Expected impact:</strong> [what improves / benefits]</li>
+<li><strong>Constraints (optional):</strong> [technical/timeline/scope]</li>
+</ul>
+</details>
+<details>
+<summary><strong>Option G — Hypothesis statement</strong></summary>
+<p><strong>We believe that</strong> [specific change] <strong>for</strong> [user group] <strong>will result in</strong> [measurable outcome]</p>
+<p><strong>because</strong> [assumptions about why this will work].</p>
+<ul>
+<li><strong>Biggest risks (optional):</strong> [what we might be wrong about]</li>
+<li><strong>Mitigation (optional):</strong> [how we'll reduce the risk]</li>
+</ul>
+</details>
+<hr>
+<h2 id="section-7-assumptions-open-questions">Section 7 — Assumptions &amp; open questions</h2>
+<blockquote><p>Every unknown gets an owner and a validation method — otherwise nobody follows up. Handed a solution?</p>
+<p>Log it here as a hypothesis marked "needs validation" (see Problem Extraction in the handbook).</p></blockquote>
+<table><thead><tr>
+<th>#</th>
+<th>Assumption / open question</th>
+<th>Owner</th>
+<th>How we'll validate</th>
+<th>Due</th>
+</tr></thead><tbody>
+<tr><td>1</td><td>[assumption]</td><td>[name]</td><td>[interviews / analytics / competitive / concept test]</td><td>[date]</td></tr>
+<tr><td>2</td><td>[assumption]</td><td>[name]</td><td>[method]</td><td>[date]</td></tr>
+</tbody></table>
+<p><strong>Validation options (scrappy):</strong> 5 user interviews (~1 wk) · competitive analysis (~2 days) · data analysis</p>
+<p>of existing behavior (~3 days) · concept testing with a prototype (~1 wk).</p>
+<hr>
+<h2 id="section-8-readiness-check-gate-before-designing">Section 8 — Readiness check (gate before designing)</h2>
+<p><strong>"Am I really ready?" diagnostic:</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > I can explain this project to a stranger in 2 minutes</li>
+<li><input type="checkbox" disabled > I can answer "why are we doing this?" with a specific business metric</li>
+<li><input type="checkbox" disabled > I know what "done" looks like (scope + success metrics)</li>
+</ul>
+<p><strong>Scope readiness:</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > I know exactly which flows/steps/screens/tasks are in focus</li>
+<li><input type="checkbox" disabled > I know what's explicitly out of scope</li>
+<li><input type="checkbox" disabled > I can explain the prioritisation rationale to someone else</li>
+<li><input type="checkbox" disabled > I know the dependencies and what might block the design</li>
+<li><input type="checkbox" disabled > The team agrees on where the problem lives (same part of the experience)</li>
+<li><input type="checkbox" disabled > I could draw a box around what I'm responsible for — and what I'm not</li>
+<li><input type="checkbox" disabled > Scope feels manageable, not vague or giant</li>
+</ul>
+<p><strong>Alignment:</strong></p>
+<ul class="task">
+<li><input type="checkbox" disabled > I've done a PM 1-on-1 on the design brief</li>
+<li><input type="checkbox" disabled > The brief has been shared for stakeholder review (deadline: [date])</li>
+</ul>
+<blockquote><p>⭐ <strong>Simple rule:</strong> If you can answer <em>"What part of the experience are we changing, and why?"</em> without</p>
+<p>hesitating → you're ready. If your answer starts with "I think maybe…" → go back to Section 3 and run the</p>
+<p>7-Step Scope Funnel.</p></blockquote>
+<p><strong>Ready to design?</strong> ☐ Yes — kickoff on [date] ☐ Not yet — blockers: [list]</p></body></html>
